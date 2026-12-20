@@ -1,0 +1,4326 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`CdpTransport characterization > applyFormat > addComment > addComment 1`] = `
+[
+  {
+    "method": "Input.dispatchKeyEvent",
+    "params": {
+      "code": "ArrowLeft",
+      "key": "ArrowLeft",
+      "modifiers": 8,
+      "nativeVirtualKeyCode": 37,
+      "type": "rawKeyDown",
+      "windowsVirtualKeyCode": 37,
+    },
+  },
+  {
+    "method": "Input.dispatchKeyEvent",
+    "params": {
+      "code": "ArrowLeft",
+      "key": "ArrowLeft",
+      "modifiers": 8,
+      "nativeVirtualKeyCode": 37,
+      "type": "keyUp",
+      "windowsVirtualKeyCode": 37,
+    },
+  },
+  {
+    "method": "Input.dispatchKeyEvent",
+    "params": {
+      "code": "ArrowLeft",
+      "key": "ArrowLeft",
+      "modifiers": 8,
+      "nativeVirtualKeyCode": 37,
+      "type": "rawKeyDown",
+      "windowsVirtualKeyCode": 37,
+    },
+  },
+  {
+    "method": "Input.dispatchKeyEvent",
+    "params": {
+      "code": "ArrowLeft",
+      "key": "ArrowLeft",
+      "modifiers": 8,
+      "nativeVirtualKeyCode": 37,
+      "type": "keyUp",
+      "windowsVirtualKeyCode": 37,
+    },
+  },
+  {
+    "method": "Input.dispatchKeyEvent",
+    "params": {
+      "code": "ArrowLeft",
+      "key": "ArrowLeft",
+      "modifiers": 8,
+      "nativeVirtualKeyCode": 37,
+      "type": "rawKeyDown",
+      "windowsVirtualKeyCode": 37,
+    },
+  },
+  {
+    "method": "Input.dispatchKeyEvent",
+    "params": {
+      "code": "ArrowLeft",
+      "key": "ArrowLeft",
+      "modifiers": 8,
+      "nativeVirtualKeyCode": 37,
+      "type": "keyUp",
+      "windowsVirtualKeyCode": 37,
+    },
+  },
+  {
+    "method": "Runtime.evaluate",
+    "params": {
+      "expression": "(() => { const selectors = ["textarea.docos-input-textarea",".docos-input-textarea",".docos-anchoreddocoview textarea",".docos-stream-view textarea","textarea[aria-label*=\\"コメント\\"]","textarea[aria-label*=\\"Comment\\"]","[role=\\"textbox\\"][aria-label*=\\"コメント\\"]","[role=\\"textbox\\"][aria-label*=\\"Comment\\"]"]; for (const el of document.querySelectorAll('[data-utsushi-preexisting], [data-utsushi-active-comment-input]')) { el.removeAttribute('data-utsushi-preexisting'); el.removeAttribute('data-utsushi-active-comment-input'); } for (const sel of selectors) { for (const el of Array.from(document.querySelectorAll(sel))) { const r = el.getBoundingClientRect(); if (r.width <= 20 || r.height <= 12) continue; const cs = getComputedStyle(el); if (cs.display === 'none' || cs.visibility === 'hidden' || Number(cs.opacity) < 0.5) continue; el.setAttribute('data-utsushi-preexisting', '1'); } } })()",
+      "returnByValue": true,
+    },
+  },
+  {
+    "method": "Runtime.evaluate",
+    "params": {
+      "expression": "(() => { const selectors = ["#insertCommentButton","[aria-label*=\\"コメントを追加\\"]","[aria-label*=\\"Add comment\\"]"]; const vw = window.innerWidth || 99999; const vh = window.innerHeight || 99999; for (const sel of selectors) { const els = Array.from(document.querySelectorAll(sel)); for (const el of els) { const r = el.getBoundingClientRect(); if (r.width <= 0 || r.height <= 0) continue; if (r.left < 0 || r.top < 0 || r.right > vw || r.bottom > vh) continue; const cs = getComputedStyle(el); if (cs.display === 'none' || cs.visibility === 'hidden' || Number(cs.opacity) < 0.5) { continue; } if (el.getAttribute('aria-hidden') === 'true') continue; return { x: r.left + r.width / 2, y: r.top + r.height / 2 }; } } return null; })()",
+      "returnByValue": true,
+    },
+  },
+  {
+    "method": "Input.dispatchMouseEvent",
+    "params": {
+      "button": "none",
+      "buttons": 0,
+      "type": "mouseMoved",
+      "x": 100,
+      "y": 50,
+    },
+  },
+  {
+    "method": "Input.dispatchMouseEvent",
+    "params": {
+      "button": "left",
+      "buttons": 1,
+      "clickCount": 1,
+      "type": "mousePressed",
+      "x": 100,
+      "y": 50,
+    },
+  },
+  {
+    "method": "Input.dispatchMouseEvent",
+    "params": {
+      "button": "left",
+      "buttons": 0,
+      "clickCount": 1,
+      "type": "mouseReleased",
+      "x": 100,
+      "y": 50,
+    },
+  },
+  {
+    "method": "Runtime.evaluate",
+    "params": {
+      "expression": "(() => { const selectors = ["textarea.docos-input-textarea",".docos-input-textarea",".docos-anchoreddocoview textarea",".docos-stream-view textarea","textarea[aria-label*=\\"コメント\\"]","textarea[aria-label*=\\"Comment\\"]","[role=\\"textbox\\"][aria-label*=\\"コメント\\"]","[role=\\"textbox\\"][aria-label*=\\"Comment\\"]"]; const isUsable = (el) => { const r = el.getBoundingClientRect(); if (r.width <= 20 || r.height <= 12) return false; const cs = getComputedStyle(el); if (cs.display === 'none' || cs.visibility === 'hidden' || Number(cs.opacity) < 0.5) return false; return true; }; const matchesAny = (el) => selectors.some((sel) => { try { return el.matches(sel); } catch { return false; } }); const selectAndMeasure = (el) => { el.setAttribute('data-utsushi-active-comment-input', '1'); const card = el.closest('.docos-anchoreddocoview, .docos-input, .docos-docoview-root') || el; if (typeof card.scrollIntoView === 'function') { card.scrollIntoView({ block: 'center', inline: 'nearest' }); } const r = el.getBoundingClientRect(); const vw = window.innerWidth || 99999; const vh = window.innerHeight || 99999; const x = r.left + r.width / 2; const y = r.top + r.height / 2; const active = document.activeElement; return { x, y, inViewport: x >= 1 && y >= 1 && x <= vw - 1 && y <= vh - 1, alreadyFocused: active === el || (active !== null && el.contains(active)), }; }; // 1. Prefer document.activeElement if Google Docs auto-focused the brand-new comment input const active = document.activeElement; if (active && active !== document.body && matchesAny(active) && isUsable(active) && !active.hasAttribute('data-utsushi-preexisting')) { return selectAndMeasure(active); } // 2. Otherwise pick the newest (last in DOM) visible comment input NOT present before click const fresh = []; for (const sel of selectors) { for (const el of Array.from(document.querySelectorAll(sel))) { if (el.hasAttribute('data-utsushi-preexisting')) continue; if (!isUsable(el)) continue; if (!fresh.includes(el)) fresh.push(el); } } if (fresh.length > 0) { return selectAndMeasure(fresh[fresh.length - 1]); } // 3. Fallback: if Docs reused an existing DOM node, only accept it if it is currently focused & empty if (active && active !== document.body && matchesAny(active) && isUsable(active)) { const val = 'value' in active ? String(active.value || '') : (active.textContent || ''); if (val.trim().length === 0) { return selectAndMeasure(active); } } return null; })()",
+      "returnByValue": true,
+    },
+  },
+  {
+    "method": "Runtime.evaluate",
+    "params": {
+      "expression": "(() => { const el = document.querySelector('[data-utsushi-active-comment-input="1"]'); if (!el) return { ok: false }; if (typeof el.focus === 'function') el.focus(); const active = document.activeElement; return { ok: active === el || (active !== null && el.contains(active)) }; })()",
+      "returnByValue": true,
+    },
+  },
+  {
+    "method": "Input.insertText",
+    "params": {
+      "text": "hello",
+    },
+  },
+  {
+    "method": "Runtime.evaluate",
+    "params": {
+      "expression": "(() => { const inputEl = document.querySelector('[data-utsushi-active-comment-input="1"]'); if (!inputEl) return null; const container = inputEl.closest('.docos-anchoreddocoview') || inputEl.closest('.docos-input') || inputEl.closest('.docos-docoview-root') || inputEl.closest('[role="dialog"]') || inputEl.parentElement; if (!container) return null; const isEnabledSubmit = (el) => { const r = el.getBoundingClientRect(); if (r.width <= 0 || r.height <= 0) return false; const cs = getComputedStyle(el); if (cs.display === 'none' || cs.visibility === 'hidden' || Number(cs.opacity) < 0.5) { return false; } if (el.hasAttribute('disabled') || el.getAttribute('aria-disabled') === 'true') { return false; } const cls = typeof el.className === 'string' ? el.className : ''; if (/disabled/i.test(cls)) return false; return true; }; let btn = null; for (const sel of ['.docos-input-post', '.docos-input-buttons-post']) { for (const el of Array.from(container.querySelectorAll(sel))) { if (isEnabledSubmit(el)) { btn = el; break; } } if (btn) break; } if (!btn) { for (const el of Array.from(container.querySelectorAll('button, [role="button"]'))) { if (!isEnabledSubmit(el)) continue; const txt = (el.textContent || el.getAttribute('aria-label') || '').trim(); if (/^(コメント|Comment)$/i.test(txt)) { btn = el; break; } } } if (!btn) return null; if (typeof btn.scrollIntoView === 'function') { btn.scrollIntoView({ block: 'center', inline: 'nearest' }); } const r = btn.getBoundingClientRect(); const vw = window.innerWidth || 99999; const vh = window.innerHeight || 99999; const x = r.left + r.width / 2; const y = r.top + r.height / 2; return { x, y, inViewport: x >= 1 && y >= 1 && x <= vw - 1 && y <= vh - 1 }; })()",
+      "returnByValue": true,
+    },
+  },
+  {
+    "method": "Runtime.evaluate",
+    "params": {
+      "expression": "Boolean(/Mac|iPhone|iPad/i.test(navigator.platform || navigator.userAgent || ''))",
+      "returnByValue": true,
+    },
+  },
+  {
+    "method": "Input.dispatchMouseEvent",
+    "params": {
+      "button": "none",
+      "buttons": 0,
+      "type": "mouseMoved",
+      "x": 200,
+      "y": 95,
+    },
+  },
+  {
+    "method": "Input.dispatchMouseEvent",
+    "params": {
+      "button": "left",
+      "buttons": 1,
+      "clickCount": 1,
+      "type": "mousePressed",
+      "x": 200,
+      "y": 95,
+    },
+  },
+  {
+    "method": "Input.dispatchMouseEvent",
+    "params": {
+      "button": "left",
+      "buttons": 0,
+      "clickCount": 1,
+      "type": "mouseReleased",
+      "x": 200,
+      "y": 95,
+    },
+  },
+  {
+    "method": "Runtime.evaluate",
+    "params": {
+      "expression": "(() => { const el = document.querySelector('[data-utsushi-active-comment-input="1"]'); if (!el || !el.isConnected) return true; const r = el.getBoundingClientRect(); if (r.width <= 0 || r.height <= 0) return true; const cs = getComputedStyle(el); if (cs.display === 'none' || cs.visibility === 'hidden' || Number(cs.opacity) < 0.5) { return true; } const val = 'value' in el ? String(el.value || '') : (el.textContent || ''); return val.trim().length === 0; })()",
+      "returnByValue": true,
+    },
+  },
+  {
+    "method": "Emulation.setFocusEmulationEnabled",
+    "params": {
+      "enabled": true,
+    },
+  },
+  {
+    "method": "Runtime.evaluate",
+    "params": {
+      "expression": "(() => { const iframe = document.querySelector('.docs-texteventtarget-iframe'); if (iframe && iframe.contentWindow && iframe.contentDocument) { const target = iframe.contentDocument.querySelector('[contenteditable="true"]') || iframe.contentDocument.body; iframe.contentWindow.focus(); if (target && typeof target.focus === 'function') { target.focus(); } return 'iframe_focused'; } return 'no_iframe'; })()",
+      "returnByValue": true,
+    },
+  },
+  {
+    "method": "Input.dispatchKeyEvent",
+    "params": {
+      "code": "End",
+      "key": "End",
+      "modifiers": 0,
+      "nativeVirtualKeyCode": 35,
+      "type": "rawKeyDown",
+      "windowsVirtualKeyCode": 35,
+    },
+  },
+  {
+    "method": "Input.dispatchKeyEvent",
+    "params": {
+      "code": "End",
+      "key": "End",
+      "modifiers": 0,
+      "nativeVirtualKeyCode": 35,
+      "type": "keyUp",
+      "windowsVirtualKeyCode": 35,
+    },
+  },
+  {
+    "method": "Runtime.evaluate",
+    "params": {
+      "expression": "(() => { for (const el of document.querySelectorAll('[data-utsushi-preexisting], [data-utsushi-active-comment-input]')) { el.removeAttribute('data-utsushi-preexisting'); el.removeAttribute('data-utsushi-active-comment-input'); } })()",
+      "returnByValue": true,
+    },
+  },
+]
+`;
+
+exports[`CdpTransport characterization > applyFormat > bold > bold 1`] = `
+[
+  {
+    "method": "Input.dispatchKeyEvent",
+    "params": {
+      "code": "ArrowLeft",
+      "key": "ArrowLeft",
+      "modifiers": 8,
+      "nativeVirtualKeyCode": 37,
+      "type": "rawKeyDown",
+      "windowsVirtualKeyCode": 37,
+    },
+  },
+  {
+    "method": "Input.dispatchKeyEvent",
+    "params": {
+      "code": "ArrowLeft",
+      "key": "ArrowLeft",
+      "modifiers": 8,
+      "nativeVirtualKeyCode": 37,
+      "type": "keyUp",
+      "windowsVirtualKeyCode": 37,
+    },
+  },
+  {
+    "method": "Input.dispatchKeyEvent",
+    "params": {
+      "code": "ArrowLeft",
+      "key": "ArrowLeft",
+      "modifiers": 8,
+      "nativeVirtualKeyCode": 37,
+      "type": "rawKeyDown",
+      "windowsVirtualKeyCode": 37,
+    },
+  },
+  {
+    "method": "Input.dispatchKeyEvent",
+    "params": {
+      "code": "ArrowLeft",
+      "key": "ArrowLeft",
+      "modifiers": 8,
+      "nativeVirtualKeyCode": 37,
+      "type": "keyUp",
+      "windowsVirtualKeyCode": 37,
+    },
+  },
+  {
+    "method": "Runtime.evaluate",
+    "params": {
+      "expression": "Boolean(/Mac|iPhone|iPad/i.test(navigator.platform || navigator.userAgent || ''))",
+      "returnByValue": true,
+    },
+  },
+  {
+    "method": "Input.dispatchKeyEvent",
+    "params": {
+      "code": "KeyB",
+      "key": "b",
+      "modifiers": 2,
+      "nativeVirtualKeyCode": 66,
+      "type": "rawKeyDown",
+      "windowsVirtualKeyCode": 66,
+    },
+  },
+  {
+    "method": "Input.dispatchKeyEvent",
+    "params": {
+      "code": "KeyB",
+      "key": "b",
+      "modifiers": 2,
+      "nativeVirtualKeyCode": 66,
+      "type": "keyUp",
+      "windowsVirtualKeyCode": 66,
+    },
+  },
+  {
+    "method": "Input.dispatchKeyEvent",
+    "params": {
+      "code": "ArrowRight",
+      "key": "ArrowRight",
+      "modifiers": 0,
+      "nativeVirtualKeyCode": 39,
+      "type": "rawKeyDown",
+      "windowsVirtualKeyCode": 39,
+    },
+  },
+  {
+    "method": "Input.dispatchKeyEvent",
+    "params": {
+      "code": "ArrowRight",
+      "key": "ArrowRight",
+      "modifiers": 0,
+      "nativeVirtualKeyCode": 39,
+      "type": "keyUp",
+      "windowsVirtualKeyCode": 39,
+    },
+  },
+]
+`;
+
+exports[`CdpTransport characterization > applyFormat > cellBgColor > cellBgColor 1`] = `
+[
+  {
+    "method": "Runtime.evaluate",
+    "params": {
+      "expression": "(() => { const selectors = ["#tableBackgroundColorButton","#backgroundColorButton","[aria-label*=\\"背景色\\"]","[aria-label*=\\"Background color\\"]"]; const vw = window.innerWidth || 99999; const vh = window.innerHeight || 99999; for (const sel of selectors) { const els = Array.from(document.querySelectorAll(sel)); for (const el of els) { const r = el.getBoundingClientRect(); if (r.width <= 0 || r.height <= 0) continue; if (r.left < 0 || r.top < 0 || r.right > vw || r.bottom > vh) continue; const cs = getComputedStyle(el); if (cs.display === 'none' || cs.visibility === 'hidden' || Number(cs.opacity) < 0.5) { continue; } if (el.getAttribute('aria-hidden') === 'true') continue; return { x: r.left + r.width / 2, y: r.top + r.height / 2 }; } } return null; })()",
+      "returnByValue": true,
+    },
+  },
+  {
+    "method": "Input.dispatchMouseEvent",
+    "params": {
+      "button": "none",
+      "buttons": 0,
+      "type": "mouseMoved",
+      "x": 100,
+      "y": 50,
+    },
+  },
+  {
+    "method": "Input.dispatchMouseEvent",
+    "params": {
+      "button": "left",
+      "buttons": 1,
+      "clickCount": 1,
+      "type": "mousePressed",
+      "x": 100,
+      "y": 50,
+    },
+  },
+  {
+    "method": "Input.dispatchMouseEvent",
+    "params": {
+      "button": "left",
+      "buttons": 0,
+      "clickCount": 1,
+      "type": "mouseReleased",
+      "x": 100,
+      "y": 50,
+    },
+  },
+  {
+    "method": "Runtime.evaluate",
+    "params": {
+      "expression": "(() => { const tr = 0; const tg = 255; const tb = 0; const parseRgb = (str) => { if (!str || str === 'transparent') return null; const m = str.match(/rgba?\\(\\s*(\\d+)\\s*,\\s*(\\d+)\\s*,\\s*(\\d+)(?:\\s*,\\s*([\\d.]+))?\\s*\\)/i); if (!m) return null; if (m[4] !== undefined && Number(m[4]) < 0.5) return null; return [Number(m[1]), Number(m[2]), Number(m[3])]; }; const parseHex = (hex) => { if (!hex) return null; const h = hex.trim().replace(/^#/, ''); if (!/^[0-9a-f]{6}$/i.test(h)) return null; return [ parseInt(h.slice(0, 2), 16), parseInt(h.slice(2, 4), 16), parseInt(h.slice(4, 6), 16), ]; }; const cells = Array.from( document.querySelectorAll( '.docs-material-colorpalette-cell, .goog-palette-cell, [role="gridcell"][data-color], [role="gridcell"] .docs-material-colorpalette-colorswatch', ), ); let best = null; for (const el of cells) { const r = el.getBoundingClientRect(); if (r.width < 10 || r.height < 10 || r.width > 40 || r.height > 40) continue; if (Math.abs(r.width - r.height) > 10) continue; if (r.top < 0 || r.left < 0) continue; const cs = getComputedStyle(el); if (cs.display === 'none' || cs.visibility === 'hidden' || Number(cs.opacity) < 0.5) continue; const inner = el.querySelector('.docs-material-colorpalette-colorswatch') || el.querySelector('[style*="background"]') || el; const rgb = parseHex(el.getAttribute('data-color')) || parseHex(inner.getAttribute && inner.getAttribute('data-color')) || parseRgb(getComputedStyle(inner).backgroundColor) || parseRgb(cs.backgroundColor); if (!rgb) continue; const dist = Math.hypot(rgb[0] - tr, rgb[1] - tg, rgb[2] - tb); if (!best || dist < best.dist) { best = { x: r.left + r.width / 2, y: r.top + r.height / 2, dist }; } } return best; })()",
+      "returnByValue": true,
+    },
+  },
+  {
+    "method": "Input.dispatchMouseEvent",
+    "params": {
+      "button": "none",
+      "buttons": 0,
+      "type": "mouseMoved",
+      "x": 120,
+      "y": 70,
+    },
+  },
+  {
+    "method": "Input.dispatchMouseEvent",
+    "params": {
+      "button": "left",
+      "buttons": 1,
+      "clickCount": 1,
+      "type": "mousePressed",
+      "x": 120,
+      "y": 70,
+    },
+  },
+  {
+    "method": "Input.dispatchMouseEvent",
+    "params": {
+      "button": "left",
+      "buttons": 0,
+      "clickCount": 1,
+      "type": "mouseReleased",
+      "x": 120,
+      "y": 70,
+    },
+  },
+  {
+    "method": "Emulation.setFocusEmulationEnabled",
+    "params": {
+      "enabled": true,
+    },
+  },
+  {
+    "method": "Runtime.evaluate",
+    "params": {
+      "expression": "(() => { const iframe = document.querySelector('.docs-texteventtarget-iframe'); if (iframe && iframe.contentWindow && iframe.contentDocument) { const target = iframe.contentDocument.querySelector('[contenteditable="true"]') || iframe.contentDocument.body; iframe.contentWindow.focus(); if (target && typeof target.focus === 'function') { target.focus(); } return 'iframe_focused'; } return 'no_iframe'; })()",
+      "returnByValue": true,
+    },
+  },
+]
+`;
+
+exports[`CdpTransport characterization > applyFormat > exitTable > exitTable 1`] = `
+[
+  {
+    "method": "Input.dispatchKeyEvent",
+    "params": {
+      "code": "ArrowDown",
+      "key": "ArrowDown",
+      "modifiers": 0,
+      "nativeVirtualKeyCode": 40,
+      "type": "rawKeyDown",
+      "windowsVirtualKeyCode": 40,
+    },
+  },
+  {
+    "method": "Input.dispatchKeyEvent",
+    "params": {
+      "code": "ArrowDown",
+      "key": "ArrowDown",
+      "modifiers": 0,
+      "nativeVirtualKeyCode": 40,
+      "type": "keyUp",
+      "windowsVirtualKeyCode": 40,
+    },
+  },
+]
+`;
+
+exports[`CdpTransport characterization > applyFormat > fontSize > backwardChars > fontSize backwardChars 1`] = `
+[
+  {
+    "method": "Input.dispatchKeyEvent",
+    "params": {
+      "code": "ArrowLeft",
+      "key": "ArrowLeft",
+      "modifiers": 8,
+      "nativeVirtualKeyCode": 37,
+      "type": "rawKeyDown",
+      "windowsVirtualKeyCode": 37,
+    },
+  },
+  {
+    "method": "Input.dispatchKeyEvent",
+    "params": {
+      "code": "ArrowLeft",
+      "key": "ArrowLeft",
+      "modifiers": 8,
+      "nativeVirtualKeyCode": 37,
+      "type": "keyUp",
+      "windowsVirtualKeyCode": 37,
+    },
+  },
+  {
+    "method": "Input.dispatchKeyEvent",
+    "params": {
+      "code": "ArrowLeft",
+      "key": "ArrowLeft",
+      "modifiers": 8,
+      "nativeVirtualKeyCode": 37,
+      "type": "rawKeyDown",
+      "windowsVirtualKeyCode": 37,
+    },
+  },
+  {
+    "method": "Input.dispatchKeyEvent",
+    "params": {
+      "code": "ArrowLeft",
+      "key": "ArrowLeft",
+      "modifiers": 8,
+      "nativeVirtualKeyCode": 37,
+      "type": "keyUp",
+      "windowsVirtualKeyCode": 37,
+    },
+  },
+  {
+    "method": "Runtime.evaluate",
+    "params": {
+      "expression": "(() => { const selectors = ["#fontSizeSelect input",".docs-font-size-inc-dec-combobox input","input[aria-label*=\\"フォント サイズ\\"]","input[aria-label*=\\"Font size\\"]"]; const vw = window.innerWidth || 99999; const vh = window.innerHeight || 99999; for (const sel of selectors) { const els = Array.from(document.querySelectorAll(sel)); for (const el of els) { const r = el.getBoundingClientRect(); if (r.width <= 0 || r.height <= 0) continue; if (r.left < 0 || r.top < 0 || r.right > vw || r.bottom > vh) continue; const cs = getComputedStyle(el); if (cs.display === 'none' || cs.visibility === 'hidden' || Number(cs.opacity) < 0.5) { continue; } if (el.getAttribute('aria-hidden') === 'true') continue; return { x: r.left + r.width / 2, y: r.top + r.height / 2 }; } } return null; })()",
+      "returnByValue": true,
+    },
+  },
+  {
+    "method": "Input.dispatchMouseEvent",
+    "params": {
+      "button": "none",
+      "buttons": 0,
+      "type": "mouseMoved",
+      "x": 100,
+      "y": 50,
+    },
+  },
+  {
+    "method": "Input.dispatchMouseEvent",
+    "params": {
+      "button": "left",
+      "buttons": 1,
+      "clickCount": 1,
+      "type": "mousePressed",
+      "x": 100,
+      "y": 50,
+    },
+  },
+  {
+    "method": "Input.dispatchMouseEvent",
+    "params": {
+      "button": "left",
+      "buttons": 0,
+      "clickCount": 1,
+      "type": "mouseReleased",
+      "x": 100,
+      "y": 50,
+    },
+  },
+  {
+    "method": "Runtime.evaluate",
+    "params": {
+      "expression": "(() => { const selectors = [ '#fontSizeSelect input', '.docs-font-size-inc-dec-combobox input', 'input[aria-label*="フォント サイズ"]', 'input[aria-label*="Font size"]', ]; for (const sel of selectors) { for (const inp of Array.from(document.querySelectorAll(sel))) { if (!(inp instanceof HTMLInputElement)) continue; const r = inp.getBoundingClientRect(); const cs = getComputedStyle(inp); if (r.width <= 0 || r.height <= 0 || cs.display === 'none' || cs.visibility === 'hidden') { continue; } inp.focus(); inp.select(); return { ok: document.activeElement === inp }; } } return { ok: false }; })()",
+      "returnByValue": true,
+    },
+  },
+  {
+    "method": "Input.dispatchKeyEvent",
+    "params": {
+      "code": "Backspace",
+      "key": "Backspace",
+      "modifiers": 0,
+      "nativeVirtualKeyCode": 8,
+      "type": "rawKeyDown",
+      "windowsVirtualKeyCode": 8,
+    },
+  },
+  {
+    "method": "Input.dispatchKeyEvent",
+    "params": {
+      "code": "Backspace",
+      "key": "Backspace",
+      "modifiers": 0,
+      "nativeVirtualKeyCode": 8,
+      "type": "keyUp",
+      "windowsVirtualKeyCode": 8,
+    },
+  },
+  {
+    "method": "Input.dispatchKeyEvent",
+    "params": {
+      "code": "Digit1",
+      "key": "1",
+      "modifiers": 0,
+      "nativeVirtualKeyCode": 49,
+      "type": "rawKeyDown",
+      "windowsVirtualKeyCode": 49,
+    },
+  },
+  {
+    "method": "Input.dispatchKeyEvent",
+    "params": {
+      "code": "Digit1",
+      "key": "1",
+      "modifiers": 0,
+      "text": "1",
+      "type": "char",
+      "unmodifiedText": "1",
+    },
+  },
+  {
+    "method": "Input.dispatchKeyEvent",
+    "params": {
+      "code": "Digit1",
+      "key": "1",
+      "modifiers": 0,
+      "nativeVirtualKeyCode": 49,
+      "type": "keyUp",
+      "windowsVirtualKeyCode": 49,
+    },
+  },
+  {
+    "method": "Input.dispatchKeyEvent",
+    "params": {
+      "code": "Digit4",
+      "key": "4",
+      "modifiers": 0,
+      "nativeVirtualKeyCode": 52,
+      "type": "rawKeyDown",
+      "windowsVirtualKeyCode": 52,
+    },
+  },
+  {
+    "method": "Input.dispatchKeyEvent",
+    "params": {
+      "code": "Digit4",
+      "key": "4",
+      "modifiers": 0,
+      "text": "4",
+      "type": "char",
+      "unmodifiedText": "4",
+    },
+  },
+  {
+    "method": "Input.dispatchKeyEvent",
+    "params": {
+      "code": "Digit4",
+      "key": "4",
+      "modifiers": 0,
+      "nativeVirtualKeyCode": 52,
+      "type": "keyUp",
+      "windowsVirtualKeyCode": 52,
+    },
+  },
+  {
+    "method": "Input.dispatchKeyEvent",
+    "params": {
+      "code": "Enter",
+      "key": "Enter",
+      "nativeVirtualKeyCode": 13,
+      "type": "rawKeyDown",
+      "windowsVirtualKeyCode": 13,
+    },
+  },
+  {
+    "method": "Input.dispatchKeyEvent",
+    "params": {
+      "code": "Enter",
+      "key": "Enter",
+      "nativeVirtualKeyCode": 13,
+      "text": "
+",
+      "type": "char",
+      "unmodifiedText": "
+",
+      "windowsVirtualKeyCode": 13,
+    },
+  },
+  {
+    "method": "Input.dispatchKeyEvent",
+    "params": {
+      "code": "Enter",
+      "key": "Enter",
+      "nativeVirtualKeyCode": 13,
+      "type": "keyUp",
+      "windowsVirtualKeyCode": 13,
+    },
+  },
+  {
+    "method": "Emulation.setFocusEmulationEnabled",
+    "params": {
+      "enabled": true,
+    },
+  },
+  {
+    "method": "Runtime.evaluate",
+    "params": {
+      "expression": "(() => { const iframe = document.querySelector('.docs-texteventtarget-iframe'); if (iframe && iframe.contentWindow && iframe.contentDocument) { const target = iframe.contentDocument.querySelector('[contenteditable="true"]') || iframe.contentDocument.body; iframe.contentWindow.focus(); if (target && typeof target.focus === 'function') { target.focus(); } return 'iframe_focused'; } return 'no_iframe'; })()",
+      "returnByValue": true,
+    },
+  },
+  {
+    "method": "Input.dispatchKeyEvent",
+    "params": {
+      "code": "ArrowRight",
+      "key": "ArrowRight",
+      "modifiers": 0,
+      "nativeVirtualKeyCode": 39,
+      "type": "rawKeyDown",
+      "windowsVirtualKeyCode": 39,
+    },
+  },
+  {
+    "method": "Input.dispatchKeyEvent",
+    "params": {
+      "code": "ArrowRight",
+      "key": "ArrowRight",
+      "modifiers": 0,
+      "nativeVirtualKeyCode": 39,
+      "type": "keyUp",
+      "windowsVirtualKeyCode": 39,
+    },
+  },
+]
+`;
+
+exports[`CdpTransport characterization > applyFormat > fontSize > cursor > fontSize cursor 1`] = `
+[
+  {
+    "method": "Runtime.evaluate",
+    "params": {
+      "expression": "(() => { const selectors = ["#fontSizeSelect input",".docs-font-size-inc-dec-combobox input","input[aria-label*=\\"フォント サイズ\\"]","input[aria-label*=\\"Font size\\"]"]; const vw = window.innerWidth || 99999; const vh = window.innerHeight || 99999; for (const sel of selectors) { const els = Array.from(document.querySelectorAll(sel)); for (const el of els) { const r = el.getBoundingClientRect(); if (r.width <= 0 || r.height <= 0) continue; if (r.left < 0 || r.top < 0 || r.right > vw || r.bottom > vh) continue; const cs = getComputedStyle(el); if (cs.display === 'none' || cs.visibility === 'hidden' || Number(cs.opacity) < 0.5) { continue; } if (el.getAttribute('aria-hidden') === 'true') continue; return { x: r.left + r.width / 2, y: r.top + r.height / 2 }; } } return null; })()",
+      "returnByValue": true,
+    },
+  },
+  {
+    "method": "Input.dispatchMouseEvent",
+    "params": {
+      "button": "none",
+      "buttons": 0,
+      "type": "mouseMoved",
+      "x": 100,
+      "y": 50,
+    },
+  },
+  {
+    "method": "Input.dispatchMouseEvent",
+    "params": {
+      "button": "left",
+      "buttons": 1,
+      "clickCount": 1,
+      "type": "mousePressed",
+      "x": 100,
+      "y": 50,
+    },
+  },
+  {
+    "method": "Input.dispatchMouseEvent",
+    "params": {
+      "button": "left",
+      "buttons": 0,
+      "clickCount": 1,
+      "type": "mouseReleased",
+      "x": 100,
+      "y": 50,
+    },
+  },
+  {
+    "method": "Runtime.evaluate",
+    "params": {
+      "expression": "(() => { const selectors = [ '#fontSizeSelect input', '.docs-font-size-inc-dec-combobox input', 'input[aria-label*="フォント サイズ"]', 'input[aria-label*="Font size"]', ]; for (const sel of selectors) { for (const inp of Array.from(document.querySelectorAll(sel))) { if (!(inp instanceof HTMLInputElement)) continue; const r = inp.getBoundingClientRect(); const cs = getComputedStyle(inp); if (r.width <= 0 || r.height <= 0 || cs.display === 'none' || cs.visibility === 'hidden') { continue; } inp.focus(); inp.select(); return { ok: document.activeElement === inp }; } } return { ok: false }; })()",
+      "returnByValue": true,
+    },
+  },
+  {
+    "method": "Input.dispatchKeyEvent",
+    "params": {
+      "code": "Backspace",
+      "key": "Backspace",
+      "modifiers": 0,
+      "nativeVirtualKeyCode": 8,
+      "type": "rawKeyDown",
+      "windowsVirtualKeyCode": 8,
+    },
+  },
+  {
+    "method": "Input.dispatchKeyEvent",
+    "params": {
+      "code": "Backspace",
+      "key": "Backspace",
+      "modifiers": 0,
+      "nativeVirtualKeyCode": 8,
+      "type": "keyUp",
+      "windowsVirtualKeyCode": 8,
+    },
+  },
+  {
+    "method": "Input.dispatchKeyEvent",
+    "params": {
+      "code": "Digit1",
+      "key": "1",
+      "modifiers": 0,
+      "nativeVirtualKeyCode": 49,
+      "type": "rawKeyDown",
+      "windowsVirtualKeyCode": 49,
+    },
+  },
+  {
+    "method": "Input.dispatchKeyEvent",
+    "params": {
+      "code": "Digit1",
+      "key": "1",
+      "modifiers": 0,
+      "text": "1",
+      "type": "char",
+      "unmodifiedText": "1",
+    },
+  },
+  {
+    "method": "Input.dispatchKeyEvent",
+    "params": {
+      "code": "Digit1",
+      "key": "1",
+      "modifiers": 0,
+      "nativeVirtualKeyCode": 49,
+      "type": "keyUp",
+      "windowsVirtualKeyCode": 49,
+    },
+  },
+  {
+    "method": "Input.dispatchKeyEvent",
+    "params": {
+      "code": "Digit4",
+      "key": "4",
+      "modifiers": 0,
+      "nativeVirtualKeyCode": 52,
+      "type": "rawKeyDown",
+      "windowsVirtualKeyCode": 52,
+    },
+  },
+  {
+    "method": "Input.dispatchKeyEvent",
+    "params": {
+      "code": "Digit4",
+      "key": "4",
+      "modifiers": 0,
+      "text": "4",
+      "type": "char",
+      "unmodifiedText": "4",
+    },
+  },
+  {
+    "method": "Input.dispatchKeyEvent",
+    "params": {
+      "code": "Digit4",
+      "key": "4",
+      "modifiers": 0,
+      "nativeVirtualKeyCode": 52,
+      "type": "keyUp",
+      "windowsVirtualKeyCode": 52,
+    },
+  },
+  {
+    "method": "Input.dispatchKeyEvent",
+    "params": {
+      "code": "Enter",
+      "key": "Enter",
+      "nativeVirtualKeyCode": 13,
+      "type": "rawKeyDown",
+      "windowsVirtualKeyCode": 13,
+    },
+  },
+  {
+    "method": "Input.dispatchKeyEvent",
+    "params": {
+      "code": "Enter",
+      "key": "Enter",
+      "nativeVirtualKeyCode": 13,
+      "text": "
+",
+      "type": "char",
+      "unmodifiedText": "
+",
+      "windowsVirtualKeyCode": 13,
+    },
+  },
+  {
+    "method": "Input.dispatchKeyEvent",
+    "params": {
+      "code": "Enter",
+      "key": "Enter",
+      "nativeVirtualKeyCode": 13,
+      "type": "keyUp",
+      "windowsVirtualKeyCode": 13,
+    },
+  },
+  {
+    "method": "Emulation.setFocusEmulationEnabled",
+    "params": {
+      "enabled": true,
+    },
+  },
+  {
+    "method": "Runtime.evaluate",
+    "params": {
+      "expression": "(() => { const iframe = document.querySelector('.docs-texteventtarget-iframe'); if (iframe && iframe.contentWindow && iframe.contentDocument) { const target = iframe.contentDocument.querySelector('[contenteditable="true"]') || iframe.contentDocument.body; iframe.contentWindow.focus(); if (target && typeof target.focus === 'function') { target.focus(); } return 'iframe_focused'; } return 'no_iframe'; })()",
+      "returnByValue": true,
+    },
+  },
+]
+`;
+
+exports[`CdpTransport characterization > applyFormat > highlightColor > color backwardChars > highlightColor color backwardChars 1`] = `
+[
+  {
+    "method": "Input.dispatchKeyEvent",
+    "params": {
+      "code": "ArrowLeft",
+      "key": "ArrowLeft",
+      "modifiers": 8,
+      "nativeVirtualKeyCode": 37,
+      "type": "rawKeyDown",
+      "windowsVirtualKeyCode": 37,
+    },
+  },
+  {
+    "method": "Input.dispatchKeyEvent",
+    "params": {
+      "code": "ArrowLeft",
+      "key": "ArrowLeft",
+      "modifiers": 8,
+      "nativeVirtualKeyCode": 37,
+      "type": "keyUp",
+      "windowsVirtualKeyCode": 37,
+    },
+  },
+  {
+    "method": "Input.dispatchKeyEvent",
+    "params": {
+      "code": "ArrowLeft",
+      "key": "ArrowLeft",
+      "modifiers": 8,
+      "nativeVirtualKeyCode": 37,
+      "type": "rawKeyDown",
+      "windowsVirtualKeyCode": 37,
+    },
+  },
+  {
+    "method": "Input.dispatchKeyEvent",
+    "params": {
+      "code": "ArrowLeft",
+      "key": "ArrowLeft",
+      "modifiers": 8,
+      "nativeVirtualKeyCode": 37,
+      "type": "keyUp",
+      "windowsVirtualKeyCode": 37,
+    },
+  },
+  {
+    "method": "Runtime.evaluate",
+    "params": {
+      "expression": "(() => { const selectors = ["#bgColorButton","[aria-label*=\\"ハイライトの色\\"]","[aria-label*=\\"Highlight color\\"]"]; const vw = window.innerWidth || 99999; const vh = window.innerHeight || 99999; for (const sel of selectors) { const els = Array.from(document.querySelectorAll(sel)); for (const el of els) { const r = el.getBoundingClientRect(); if (r.width <= 0 || r.height <= 0) continue; if (r.left < 0 || r.top < 0 || r.right > vw || r.bottom > vh) continue; const cs = getComputedStyle(el); if (cs.display === 'none' || cs.visibility === 'hidden' || Number(cs.opacity) < 0.5) { continue; } if (el.getAttribute('aria-hidden') === 'true') continue; return { x: r.left + r.width / 2, y: r.top + r.height / 2 }; } } return null; })()",
+      "returnByValue": true,
+    },
+  },
+  {
+    "method": "Input.dispatchMouseEvent",
+    "params": {
+      "button": "none",
+      "buttons": 0,
+      "type": "mouseMoved",
+      "x": 100,
+      "y": 50,
+    },
+  },
+  {
+    "method": "Input.dispatchMouseEvent",
+    "params": {
+      "button": "left",
+      "buttons": 1,
+      "clickCount": 1,
+      "type": "mousePressed",
+      "x": 100,
+      "y": 50,
+    },
+  },
+  {
+    "method": "Input.dispatchMouseEvent",
+    "params": {
+      "button": "left",
+      "buttons": 0,
+      "clickCount": 1,
+      "type": "mouseReleased",
+      "x": 100,
+      "y": 50,
+    },
+  },
+  {
+    "method": "Runtime.evaluate",
+    "params": {
+      "expression": "(() => { const tr = 255; const tg = 255; const tb = 0; const parseRgb = (str) => { if (!str || str === 'transparent') return null; const m = str.match(/rgba?\\(\\s*(\\d+)\\s*,\\s*(\\d+)\\s*,\\s*(\\d+)(?:\\s*,\\s*([\\d.]+))?\\s*\\)/i); if (!m) return null; if (m[4] !== undefined && Number(m[4]) < 0.5) return null; return [Number(m[1]), Number(m[2]), Number(m[3])]; }; const parseHex = (hex) => { if (!hex) return null; const h = hex.trim().replace(/^#/, ''); if (!/^[0-9a-f]{6}$/i.test(h)) return null; return [ parseInt(h.slice(0, 2), 16), parseInt(h.slice(2, 4), 16), parseInt(h.slice(4, 6), 16), ]; }; const cells = Array.from( document.querySelectorAll( '.docs-material-colorpalette-cell, .goog-palette-cell, [role="gridcell"][data-color], [role="gridcell"] .docs-material-colorpalette-colorswatch', ), ); let best = null; for (const el of cells) { const r = el.getBoundingClientRect(); if (r.width < 10 || r.height < 10 || r.width > 40 || r.height > 40) continue; if (Math.abs(r.width - r.height) > 10) continue; if (r.top < 0 || r.left < 0) continue; const cs = getComputedStyle(el); if (cs.display === 'none' || cs.visibility === 'hidden' || Number(cs.opacity) < 0.5) continue; const inner = el.querySelector('.docs-material-colorpalette-colorswatch') || el.querySelector('[style*="background"]') || el; const rgb = parseHex(el.getAttribute('data-color')) || parseHex(inner.getAttribute && inner.getAttribute('data-color')) || parseRgb(getComputedStyle(inner).backgroundColor) || parseRgb(cs.backgroundColor); if (!rgb) continue; const dist = Math.hypot(rgb[0] - tr, rgb[1] - tg, rgb[2] - tb); if (!best || dist < best.dist) { best = { x: r.left + r.width / 2, y: r.top + r.height / 2, dist }; } } return best; })()",
+      "returnByValue": true,
+    },
+  },
+  {
+    "method": "Input.dispatchMouseEvent",
+    "params": {
+      "button": "none",
+      "buttons": 0,
+      "type": "mouseMoved",
+      "x": 120,
+      "y": 70,
+    },
+  },
+  {
+    "method": "Input.dispatchMouseEvent",
+    "params": {
+      "button": "left",
+      "buttons": 1,
+      "clickCount": 1,
+      "type": "mousePressed",
+      "x": 120,
+      "y": 70,
+    },
+  },
+  {
+    "method": "Input.dispatchMouseEvent",
+    "params": {
+      "button": "left",
+      "buttons": 0,
+      "clickCount": 1,
+      "type": "mouseReleased",
+      "x": 120,
+      "y": 70,
+    },
+  },
+  {
+    "method": "Emulation.setFocusEmulationEnabled",
+    "params": {
+      "enabled": true,
+    },
+  },
+  {
+    "method": "Runtime.evaluate",
+    "params": {
+      "expression": "(() => { const iframe = document.querySelector('.docs-texteventtarget-iframe'); if (iframe && iframe.contentWindow && iframe.contentDocument) { const target = iframe.contentDocument.querySelector('[contenteditable="true"]') || iframe.contentDocument.body; iframe.contentWindow.focus(); if (target && typeof target.focus === 'function') { target.focus(); } return 'iframe_focused'; } return 'no_iframe'; })()",
+      "returnByValue": true,
+    },
+  },
+  {
+    "method": "Input.dispatchKeyEvent",
+    "params": {
+      "code": "ArrowRight",
+      "key": "ArrowRight",
+      "modifiers": 0,
+      "nativeVirtualKeyCode": 39,
+      "type": "rawKeyDown",
+      "windowsVirtualKeyCode": 39,
+    },
+  },
+  {
+    "method": "Input.dispatchKeyEvent",
+    "params": {
+      "code": "ArrowRight",
+      "key": "ArrowRight",
+      "modifiers": 0,
+      "nativeVirtualKeyCode": 39,
+      "type": "keyUp",
+      "windowsVirtualKeyCode": 39,
+    },
+  },
+]
+`;
+
+exports[`CdpTransport characterization > applyFormat > highlightColor > null color cursor > highlightColor null cursor 1`] = `
+[
+  {
+    "method": "Runtime.evaluate",
+    "params": {
+      "expression": "(() => { const selectors = ["#bgColorButton","[aria-label*=\\"ハイライトの色\\"]","[aria-label*=\\"Highlight color\\"]"]; const vw = window.innerWidth || 99999; const vh = window.innerHeight || 99999; for (const sel of selectors) { const els = Array.from(document.querySelectorAll(sel)); for (const el of els) { const r = el.getBoundingClientRect(); if (r.width <= 0 || r.height <= 0) continue; if (r.left < 0 || r.top < 0 || r.right > vw || r.bottom > vh) continue; const cs = getComputedStyle(el); if (cs.display === 'none' || cs.visibility === 'hidden' || Number(cs.opacity) < 0.5) { continue; } if (el.getAttribute('aria-hidden') === 'true') continue; return { x: r.left + r.width / 2, y: r.top + r.height / 2 }; } } return null; })()",
+      "returnByValue": true,
+    },
+  },
+  {
+    "method": "Input.dispatchMouseEvent",
+    "params": {
+      "button": "none",
+      "buttons": 0,
+      "type": "mouseMoved",
+      "x": 100,
+      "y": 50,
+    },
+  },
+  {
+    "method": "Input.dispatchMouseEvent",
+    "params": {
+      "button": "left",
+      "buttons": 1,
+      "clickCount": 1,
+      "type": "mousePressed",
+      "x": 100,
+      "y": 50,
+    },
+  },
+  {
+    "method": "Input.dispatchMouseEvent",
+    "params": {
+      "button": "left",
+      "buttons": 0,
+      "clickCount": 1,
+      "type": "mouseReleased",
+      "x": 100,
+      "y": 50,
+    },
+  },
+  {
+    "method": "Runtime.evaluate",
+    "params": {
+      "expression": "(() => { const directSelectors = [ '.docs-material-colorpalette-none-button', '[aria-label="なし"]', '[aria-label="None"]', ]; const isVisible = (el) => { const r = el.getBoundingClientRect(); if (r.width <= 0 || r.height <= 0 || r.top < 0 || r.left < 0) return null; const cs = getComputedStyle(el); if (cs.display === 'none' || cs.visibility === 'hidden' || Number(cs.opacity) < 0.5) { return null; } return { x: r.left + r.width / 2, y: r.top + r.height / 2 }; }; for (const sel of directSelectors) { for (const el of Array.from(document.querySelectorAll(sel))) { const pos = isVisible(el); if (pos) return pos; } } const popupButtons = Array.from( document.querySelectorAll( '.goog-menu button, .goog-menu [role="menuitem"], .goog-menu [role="button"], .docs-colormenupopup button, .docs-colormenupopup [role="menuitem"], .docs-colormenupopup [role="button"], .docs-material-colorpalette-none-button, [role="menu"] [role="menuitem"]', ), ); for (const el of popupButtons) { const pos = isVisible(el); if (!pos) continue; const txt = (el.textContent || el.getAttribute('aria-label') || el.getAttribute('title') || '').trim(); if (/^(なし|None|透明|Transparent|ハイライトなし|No highlight)$/i.test(txt)) { return pos; } } return null; })()",
+      "returnByValue": true,
+    },
+  },
+  {
+    "method": "Input.dispatchMouseEvent",
+    "params": {
+      "button": "none",
+      "buttons": 0,
+      "type": "mouseMoved",
+      "x": 150,
+      "y": 60,
+    },
+  },
+  {
+    "method": "Input.dispatchMouseEvent",
+    "params": {
+      "button": "left",
+      "buttons": 1,
+      "clickCount": 1,
+      "type": "mousePressed",
+      "x": 150,
+      "y": 60,
+    },
+  },
+  {
+    "method": "Input.dispatchMouseEvent",
+    "params": {
+      "button": "left",
+      "buttons": 0,
+      "clickCount": 1,
+      "type": "mouseReleased",
+      "x": 150,
+      "y": 60,
+    },
+  },
+  {
+    "method": "Emulation.setFocusEmulationEnabled",
+    "params": {
+      "enabled": true,
+    },
+  },
+  {
+    "method": "Runtime.evaluate",
+    "params": {
+      "expression": "(() => { const iframe = document.querySelector('.docs-texteventtarget-iframe'); if (iframe && iframe.contentWindow && iframe.contentDocument) { const target = iframe.contentDocument.querySelector('[contenteditable="true"]') || iframe.contentDocument.body; iframe.contentWindow.focus(); if (target && typeof target.focus === 'function') { target.focus(); } return 'iframe_focused'; } return 'no_iframe'; })()",
+      "returnByValue": true,
+    },
+  },
+]
+`;
+
+exports[`CdpTransport characterization > applyFormat > inlineFormat > bold backwardChars > inlineFormat bold backwardChars 1`] = `
+[
+  {
+    "method": "Input.dispatchKeyEvent",
+    "params": {
+      "code": "ArrowLeft",
+      "key": "ArrowLeft",
+      "modifiers": 8,
+      "nativeVirtualKeyCode": 37,
+      "type": "rawKeyDown",
+      "windowsVirtualKeyCode": 37,
+    },
+  },
+  {
+    "method": "Input.dispatchKeyEvent",
+    "params": {
+      "code": "ArrowLeft",
+      "key": "ArrowLeft",
+      "modifiers": 8,
+      "nativeVirtualKeyCode": 37,
+      "type": "keyUp",
+      "windowsVirtualKeyCode": 37,
+    },
+  },
+  {
+    "method": "Input.dispatchKeyEvent",
+    "params": {
+      "code": "ArrowLeft",
+      "key": "ArrowLeft",
+      "modifiers": 8,
+      "nativeVirtualKeyCode": 37,
+      "type": "rawKeyDown",
+      "windowsVirtualKeyCode": 37,
+    },
+  },
+  {
+    "method": "Input.dispatchKeyEvent",
+    "params": {
+      "code": "ArrowLeft",
+      "key": "ArrowLeft",
+      "modifiers": 8,
+      "nativeVirtualKeyCode": 37,
+      "type": "keyUp",
+      "windowsVirtualKeyCode": 37,
+    },
+  },
+  {
+    "method": "Runtime.evaluate",
+    "params": {
+      "expression": "Boolean(/Mac|iPhone|iPad/i.test(navigator.platform || navigator.userAgent || ''))",
+      "returnByValue": true,
+    },
+  },
+  {
+    "method": "Input.dispatchKeyEvent",
+    "params": {
+      "code": "KeyB",
+      "key": "b",
+      "modifiers": 2,
+      "nativeVirtualKeyCode": 66,
+      "type": "rawKeyDown",
+      "windowsVirtualKeyCode": 66,
+    },
+  },
+  {
+    "method": "Input.dispatchKeyEvent",
+    "params": {
+      "code": "KeyB",
+      "key": "b",
+      "modifiers": 2,
+      "nativeVirtualKeyCode": 66,
+      "type": "keyUp",
+      "windowsVirtualKeyCode": 66,
+    },
+  },
+  {
+    "method": "Input.dispatchKeyEvent",
+    "params": {
+      "code": "ArrowRight",
+      "key": "ArrowRight",
+      "modifiers": 0,
+      "nativeVirtualKeyCode": 39,
+      "type": "rawKeyDown",
+      "windowsVirtualKeyCode": 39,
+    },
+  },
+  {
+    "method": "Input.dispatchKeyEvent",
+    "params": {
+      "code": "ArrowRight",
+      "key": "ArrowRight",
+      "modifiers": 0,
+      "nativeVirtualKeyCode": 39,
+      "type": "keyUp",
+      "windowsVirtualKeyCode": 39,
+    },
+  },
+]
+`;
+
+exports[`CdpTransport characterization > applyFormat > inlineFormat > italic cursor > inlineFormat italic cursor 1`] = `
+[
+  {
+    "method": "Runtime.evaluate",
+    "params": {
+      "expression": "(() => { const el = document.querySelector("#italicButton"); if (!el) return null; const pressed = el.getAttribute('aria-pressed'); if (pressed === 'true') return true; if (pressed === 'false') return false; return null; })()",
+      "returnByValue": true,
+    },
+  },
+  {
+    "method": "Runtime.evaluate",
+    "params": {
+      "expression": "Boolean(/Mac|iPhone|iPad/i.test(navigator.platform || navigator.userAgent || ''))",
+      "returnByValue": true,
+    },
+  },
+  {
+    "method": "Input.dispatchKeyEvent",
+    "params": {
+      "code": "KeyI",
+      "key": "i",
+      "modifiers": 2,
+      "nativeVirtualKeyCode": 73,
+      "type": "rawKeyDown",
+      "windowsVirtualKeyCode": 73,
+    },
+  },
+  {
+    "method": "Input.dispatchKeyEvent",
+    "params": {
+      "code": "KeyI",
+      "key": "i",
+      "modifiers": 2,
+      "nativeVirtualKeyCode": 73,
+      "type": "keyUp",
+      "windowsVirtualKeyCode": 73,
+    },
+  },
+]
+`;
+
+exports[`CdpTransport characterization > applyFormat > inlineFormat > strike backwardChars > inlineFormat strike backwardChars 1`] = `
+[
+  {
+    "method": "Input.dispatchKeyEvent",
+    "params": {
+      "code": "ArrowLeft",
+      "key": "ArrowLeft",
+      "modifiers": 8,
+      "nativeVirtualKeyCode": 37,
+      "type": "rawKeyDown",
+      "windowsVirtualKeyCode": 37,
+    },
+  },
+  {
+    "method": "Input.dispatchKeyEvent",
+    "params": {
+      "code": "ArrowLeft",
+      "key": "ArrowLeft",
+      "modifiers": 8,
+      "nativeVirtualKeyCode": 37,
+      "type": "keyUp",
+      "windowsVirtualKeyCode": 37,
+    },
+  },
+  {
+    "method": "Input.dispatchKeyEvent",
+    "params": {
+      "code": "ArrowLeft",
+      "key": "ArrowLeft",
+      "modifiers": 8,
+      "nativeVirtualKeyCode": 37,
+      "type": "rawKeyDown",
+      "windowsVirtualKeyCode": 37,
+    },
+  },
+  {
+    "method": "Input.dispatchKeyEvent",
+    "params": {
+      "code": "ArrowLeft",
+      "key": "ArrowLeft",
+      "modifiers": 8,
+      "nativeVirtualKeyCode": 37,
+      "type": "keyUp",
+      "windowsVirtualKeyCode": 37,
+    },
+  },
+  {
+    "method": "Runtime.evaluate",
+    "params": {
+      "expression": "Boolean(/Mac|iPhone|iPad/i.test(navigator.platform || navigator.userAgent || ''))",
+      "returnByValue": true,
+    },
+  },
+  {
+    "method": "Runtime.evaluate",
+    "params": {
+      "expression": "(() => { const selectors = ["#docs-format-menu","[role=\\"menubar\\"] [aria-label*=\\"表示形式\\"]","[role=\\"menubar\\"] [aria-label*=\\"Format\\"]"]; const vw = window.innerWidth || 99999; const vh = window.innerHeight || 99999; for (const sel of selectors) { const els = Array.from(document.querySelectorAll(sel)); for (const el of els) { const r = el.getBoundingClientRect(); if (r.width <= 0 || r.height <= 0) continue; if (r.left < 0 || r.top < 0 || r.right > vw || r.bottom > vh) continue; const cs = getComputedStyle(el); if (cs.display === 'none' || cs.visibility === 'hidden' || Number(cs.opacity) < 0.5) { continue; } if (el.getAttribute('aria-hidden') === 'true') continue; return { x: r.left + r.width / 2, y: r.top + r.height / 2 }; } } return null; })()",
+      "returnByValue": true,
+    },
+  },
+  {
+    "method": "Input.dispatchMouseEvent",
+    "params": {
+      "button": "none",
+      "buttons": 0,
+      "type": "mouseMoved",
+      "x": 100,
+      "y": 50,
+    },
+  },
+  {
+    "method": "Input.dispatchMouseEvent",
+    "params": {
+      "button": "left",
+      "buttons": 1,
+      "clickCount": 1,
+      "type": "mousePressed",
+      "x": 100,
+      "y": 50,
+    },
+  },
+  {
+    "method": "Input.dispatchMouseEvent",
+    "params": {
+      "button": "left",
+      "buttons": 0,
+      "clickCount": 1,
+      "type": "mouseReleased",
+      "x": 100,
+      "y": 50,
+    },
+  },
+  {
+    "method": "Runtime.evaluate",
+    "params": {
+      "expression": "(() => { const candidates = Array.from( document.querySelectorAll('.goog-menuitem, .goog-submenu, [role="menuitem"]'), ); for (const el of candidates) { const r = el.getBoundingClientRect(); if (r.width < 20 || r.height < 12) continue; const cs = getComputedStyle(el); if (cs.display === 'none' || cs.visibility === 'hidden' || Number(cs.opacity) < 0.5) continue; const labelEl = el.querySelector('.goog-menuitem-label') || el.querySelector('.goog-menuitem-content') || el; const txt = (labelEl.textContent || el.getAttribute('aria-label') || '').replace(/\\s+/g, ' ').trim(); const cleaned = txt.replace(/[▸►▶>]+$/g, '').replace(/\\s*[\\(（][A-Za-z][\\)）]\\s*$/g, '').trim(); if (cleaned === 'テキスト' || /^Text$/i.test(cleaned)) { return { x: r.left + r.width / 2, y: r.top + r.height / 2 }; } } return null; })()",
+      "returnByValue": true,
+    },
+  },
+  {
+    "method": "Input.dispatchMouseEvent",
+    "params": {
+      "button": "none",
+      "buttons": 0,
+      "type": "mouseMoved",
+      "x": 130,
+      "y": 80,
+    },
+  },
+  {
+    "method": "Runtime.evaluate",
+    "params": {
+      "expression": "(() => { const candidates = Array.from( document.querySelectorAll('.goog-menuitem, [role="menuitem"]'), ); for (const el of candidates) { const r = el.getBoundingClientRect(); if (r.width < 20 || r.height < 12) continue; const cs = getComputedStyle(el); if (cs.display === 'none' || cs.visibility === 'hidden' || Number(cs.opacity) < 0.5) continue; const labelEl = el.querySelector('.goog-menuitem-label') || el.querySelector('.goog-menuitem-content') || el; const txt = (labelEl.textContent || el.getAttribute('aria-label') || '').replace(/\\s+/g, ' ').trim(); if (/取り消し線|打ち消し線|Strikethrough/i.test(txt)) { return { x: r.left + r.width / 2, y: r.top + r.height / 2 }; } } return null; })()",
+      "returnByValue": true,
+    },
+  },
+  {
+    "method": "Input.dispatchMouseEvent",
+    "params": {
+      "button": "none",
+      "buttons": 0,
+      "type": "mouseMoved",
+      "x": 140,
+      "y": 90,
+    },
+  },
+  {
+    "method": "Input.dispatchMouseEvent",
+    "params": {
+      "button": "left",
+      "buttons": 1,
+      "clickCount": 1,
+      "type": "mousePressed",
+      "x": 140,
+      "y": 90,
+    },
+  },
+  {
+    "method": "Input.dispatchMouseEvent",
+    "params": {
+      "button": "left",
+      "buttons": 0,
+      "clickCount": 1,
+      "type": "mouseReleased",
+      "x": 140,
+      "y": 90,
+    },
+  },
+  {
+    "method": "Emulation.setFocusEmulationEnabled",
+    "params": {
+      "enabled": true,
+    },
+  },
+  {
+    "method": "Runtime.evaluate",
+    "params": {
+      "expression": "(() => { const iframe = document.querySelector('.docs-texteventtarget-iframe'); if (iframe && iframe.contentWindow && iframe.contentDocument) { const target = iframe.contentDocument.querySelector('[contenteditable="true"]') || iframe.contentDocument.body; iframe.contentWindow.focus(); if (target && typeof target.focus === 'function') { target.focus(); } return 'iframe_focused'; } return 'no_iframe'; })()",
+      "returnByValue": true,
+    },
+  },
+  {
+    "method": "Input.dispatchKeyEvent",
+    "params": {
+      "code": "ArrowRight",
+      "key": "ArrowRight",
+      "modifiers": 0,
+      "nativeVirtualKeyCode": 39,
+      "type": "rawKeyDown",
+      "windowsVirtualKeyCode": 39,
+    },
+  },
+  {
+    "method": "Input.dispatchKeyEvent",
+    "params": {
+      "code": "ArrowRight",
+      "key": "ArrowRight",
+      "modifiers": 0,
+      "nativeVirtualKeyCode": 39,
+      "type": "keyUp",
+      "windowsVirtualKeyCode": 39,
+    },
+  },
+]
+`;
+
+exports[`CdpTransport characterization > applyFormat > inlineFormat > strike cursor > inlineFormat strike cursor 1`] = `
+[
+  {
+    "method": "Runtime.evaluate",
+    "params": {
+      "expression": "Boolean(/Mac|iPhone|iPad/i.test(navigator.platform || navigator.userAgent || ''))",
+      "returnByValue": true,
+    },
+  },
+  {
+    "method": "Runtime.evaluate",
+    "params": {
+      "expression": "(() => { const selectors = ["#docs-format-menu","[role=\\"menubar\\"] [aria-label*=\\"表示形式\\"]","[role=\\"menubar\\"] [aria-label*=\\"Format\\"]"]; const vw = window.innerWidth || 99999; const vh = window.innerHeight || 99999; for (const sel of selectors) { const els = Array.from(document.querySelectorAll(sel)); for (const el of els) { const r = el.getBoundingClientRect(); if (r.width <= 0 || r.height <= 0) continue; if (r.left < 0 || r.top < 0 || r.right > vw || r.bottom > vh) continue; const cs = getComputedStyle(el); if (cs.display === 'none' || cs.visibility === 'hidden' || Number(cs.opacity) < 0.5) { continue; } if (el.getAttribute('aria-hidden') === 'true') continue; return { x: r.left + r.width / 2, y: r.top + r.height / 2 }; } } return null; })()",
+      "returnByValue": true,
+    },
+  },
+  {
+    "method": "Input.dispatchMouseEvent",
+    "params": {
+      "button": "none",
+      "buttons": 0,
+      "type": "mouseMoved",
+      "x": 100,
+      "y": 50,
+    },
+  },
+  {
+    "method": "Input.dispatchMouseEvent",
+    "params": {
+      "button": "left",
+      "buttons": 1,
+      "clickCount": 1,
+      "type": "mousePressed",
+      "x": 100,
+      "y": 50,
+    },
+  },
+  {
+    "method": "Input.dispatchMouseEvent",
+    "params": {
+      "button": "left",
+      "buttons": 0,
+      "clickCount": 1,
+      "type": "mouseReleased",
+      "x": 100,
+      "y": 50,
+    },
+  },
+  {
+    "method": "Runtime.evaluate",
+    "params": {
+      "expression": "(() => { const candidates = Array.from( document.querySelectorAll('.goog-menuitem, .goog-submenu, [role="menuitem"]'), ); for (const el of candidates) { const r = el.getBoundingClientRect(); if (r.width < 20 || r.height < 12) continue; const cs = getComputedStyle(el); if (cs.display === 'none' || cs.visibility === 'hidden' || Number(cs.opacity) < 0.5) continue; const labelEl = el.querySelector('.goog-menuitem-label') || el.querySelector('.goog-menuitem-content') || el; const txt = (labelEl.textContent || el.getAttribute('aria-label') || '').replace(/\\s+/g, ' ').trim(); const cleaned = txt.replace(/[▸►▶>]+$/g, '').replace(/\\s*[\\(（][A-Za-z][\\)）]\\s*$/g, '').trim(); if (cleaned === 'テキスト' || /^Text$/i.test(cleaned)) { return { x: r.left + r.width / 2, y: r.top + r.height / 2 }; } } return null; })()",
+      "returnByValue": true,
+    },
+  },
+  {
+    "method": "Input.dispatchMouseEvent",
+    "params": {
+      "button": "none",
+      "buttons": 0,
+      "type": "mouseMoved",
+      "x": 130,
+      "y": 80,
+    },
+  },
+  {
+    "method": "Runtime.evaluate",
+    "params": {
+      "expression": "(() => { const candidates = Array.from( document.querySelectorAll('.goog-menuitem, [role="menuitem"]'), ); for (const el of candidates) { const r = el.getBoundingClientRect(); if (r.width < 20 || r.height < 12) continue; const cs = getComputedStyle(el); if (cs.display === 'none' || cs.visibility === 'hidden' || Number(cs.opacity) < 0.5) continue; const labelEl = el.querySelector('.goog-menuitem-label') || el.querySelector('.goog-menuitem-content') || el; const txt = (labelEl.textContent || el.getAttribute('aria-label') || '').replace(/\\s+/g, ' ').trim(); if (/取り消し線|打ち消し線|Strikethrough/i.test(txt)) { return { x: r.left + r.width / 2, y: r.top + r.height / 2 }; } } return null; })()",
+      "returnByValue": true,
+    },
+  },
+  {
+    "method": "Input.dispatchMouseEvent",
+    "params": {
+      "button": "none",
+      "buttons": 0,
+      "type": "mouseMoved",
+      "x": 140,
+      "y": 90,
+    },
+  },
+  {
+    "method": "Input.dispatchMouseEvent",
+    "params": {
+      "button": "left",
+      "buttons": 1,
+      "clickCount": 1,
+      "type": "mousePressed",
+      "x": 140,
+      "y": 90,
+    },
+  },
+  {
+    "method": "Input.dispatchMouseEvent",
+    "params": {
+      "button": "left",
+      "buttons": 0,
+      "clickCount": 1,
+      "type": "mouseReleased",
+      "x": 140,
+      "y": 90,
+    },
+  },
+  {
+    "method": "Emulation.setFocusEmulationEnabled",
+    "params": {
+      "enabled": true,
+    },
+  },
+  {
+    "method": "Runtime.evaluate",
+    "params": {
+      "expression": "(() => { const iframe = document.querySelector('.docs-texteventtarget-iframe'); if (iframe && iframe.contentWindow && iframe.contentDocument) { const target = iframe.contentDocument.querySelector('[contenteditable="true"]') || iframe.contentDocument.body; iframe.contentWindow.focus(); if (target && typeof target.focus === 'function') { target.focus(); } return 'iframe_focused'; } return 'no_iframe'; })()",
+      "returnByValue": true,
+    },
+  },
+]
+`;
+
+exports[`CdpTransport characterization > applyFormat > inlineFormat > underline backwardChars > inlineFormat underline backwardChars 1`] = `
+[
+  {
+    "method": "Input.dispatchKeyEvent",
+    "params": {
+      "code": "ArrowLeft",
+      "key": "ArrowLeft",
+      "modifiers": 8,
+      "nativeVirtualKeyCode": 37,
+      "type": "rawKeyDown",
+      "windowsVirtualKeyCode": 37,
+    },
+  },
+  {
+    "method": "Input.dispatchKeyEvent",
+    "params": {
+      "code": "ArrowLeft",
+      "key": "ArrowLeft",
+      "modifiers": 8,
+      "nativeVirtualKeyCode": 37,
+      "type": "keyUp",
+      "windowsVirtualKeyCode": 37,
+    },
+  },
+  {
+    "method": "Runtime.evaluate",
+    "params": {
+      "expression": "Boolean(/Mac|iPhone|iPad/i.test(navigator.platform || navigator.userAgent || ''))",
+      "returnByValue": true,
+    },
+  },
+  {
+    "method": "Input.dispatchKeyEvent",
+    "params": {
+      "code": "KeyU",
+      "key": "u",
+      "modifiers": 2,
+      "nativeVirtualKeyCode": 85,
+      "type": "rawKeyDown",
+      "windowsVirtualKeyCode": 85,
+    },
+  },
+  {
+    "method": "Input.dispatchKeyEvent",
+    "params": {
+      "code": "KeyU",
+      "key": "u",
+      "modifiers": 2,
+      "nativeVirtualKeyCode": 85,
+      "type": "keyUp",
+      "windowsVirtualKeyCode": 85,
+    },
+  },
+  {
+    "method": "Input.dispatchKeyEvent",
+    "params": {
+      "code": "ArrowRight",
+      "key": "ArrowRight",
+      "modifiers": 0,
+      "nativeVirtualKeyCode": 39,
+      "type": "rawKeyDown",
+      "windowsVirtualKeyCode": 39,
+    },
+  },
+  {
+    "method": "Input.dispatchKeyEvent",
+    "params": {
+      "code": "ArrowRight",
+      "key": "ArrowRight",
+      "modifiers": 0,
+      "nativeVirtualKeyCode": 39,
+      "type": "keyUp",
+      "windowsVirtualKeyCode": 39,
+    },
+  },
+]
+`;
+
+exports[`CdpTransport characterization > applyFormat > insertImage > insertImage 1`] = `
+[
+  {
+    "method": "Emulation.setFocusEmulationEnabled",
+    "params": {
+      "enabled": true,
+    },
+  },
+  {
+    "method": "Browser.grantPermissions",
+    "params": {
+      "origin": "https://docs.google.com",
+      "permissions": [
+        "clipboardReadWrite",
+        "clipboardSanitizedWrite",
+      ],
+    },
+  },
+  {
+    "method": "Runtime.evaluate",
+    "params": {
+      "awaitPromise": true,
+      "expression": "(async () => { try { const dataUrl = "data:image/png;base64,AAAA"; const commaIdx = dataUrl.indexOf(','); if (commaIdx === -1) { return { ok: false, error: '不正な data URL です' }; } const base64 = dataUrl.slice(commaIdx + 1); const binStr = atob(base64); const bytes = new Uint8Array(binStr.length); for (let i = 0; i < binStr.length; i++) { bytes[i] = binStr.charCodeAt(i); } const blob = new Blob([bytes], { type: 'image/png' }); window.focus(); await navigator.clipboard.write([new ClipboardItem({ 'image/png': blob })]); return { ok: true }; } catch (err) { return { ok: false, error: err instanceof Error ? err.message : String(err) }; } })()",
+      "returnByValue": true,
+      "userGesture": true,
+    },
+  },
+  {
+    "method": "Emulation.setFocusEmulationEnabled",
+    "params": {
+      "enabled": true,
+    },
+  },
+  {
+    "method": "Runtime.evaluate",
+    "params": {
+      "expression": "(() => { const iframe = document.querySelector('.docs-texteventtarget-iframe'); if (iframe && iframe.contentWindow && iframe.contentDocument) { const target = iframe.contentDocument.querySelector('[contenteditable="true"]') || iframe.contentDocument.body; iframe.contentWindow.focus(); if (target && typeof target.focus === 'function') { target.focus(); } return 'iframe_focused'; } return 'no_iframe'; })()",
+      "returnByValue": true,
+    },
+  },
+  {
+    "method": "Runtime.evaluate",
+    "params": {
+      "expression": "Boolean(/Mac|iPhone|iPad/i.test(navigator.platform || navigator.userAgent || ''))",
+      "returnByValue": true,
+    },
+  },
+  {
+    "method": "Input.dispatchKeyEvent",
+    "params": {
+      "code": "KeyV",
+      "commands": [
+        "paste",
+      ],
+      "key": "v",
+      "modifiers": 2,
+      "nativeVirtualKeyCode": 86,
+      "type": "rawKeyDown",
+      "windowsVirtualKeyCode": 86,
+    },
+  },
+  {
+    "method": "Input.dispatchKeyEvent",
+    "params": {
+      "code": "KeyV",
+      "key": "v",
+      "modifiers": 2,
+      "nativeVirtualKeyCode": 86,
+      "type": "keyUp",
+      "windowsVirtualKeyCode": 86,
+    },
+  },
+  {
+    "method": "Emulation.setFocusEmulationEnabled",
+    "params": {
+      "enabled": true,
+    },
+  },
+  {
+    "method": "Runtime.evaluate",
+    "params": {
+      "expression": "(() => { const iframe = document.querySelector('.docs-texteventtarget-iframe'); if (iframe && iframe.contentWindow && iframe.contentDocument) { const target = iframe.contentDocument.querySelector('[contenteditable="true"]') || iframe.contentDocument.body; iframe.contentWindow.focus(); if (target && typeof target.focus === 'function') { target.focus(); } return 'iframe_focused'; } return 'no_iframe'; })()",
+      "returnByValue": true,
+    },
+  },
+]
+`;
+
+exports[`CdpTransport characterization > applyFormat > insertLink > insertLink 1`] = `
+[
+  {
+    "method": "Input.dispatchKeyEvent",
+    "params": {
+      "code": "ArrowLeft",
+      "key": "ArrowLeft",
+      "modifiers": 8,
+      "nativeVirtualKeyCode": 37,
+      "type": "rawKeyDown",
+      "windowsVirtualKeyCode": 37,
+    },
+  },
+  {
+    "method": "Input.dispatchKeyEvent",
+    "params": {
+      "code": "ArrowLeft",
+      "key": "ArrowLeft",
+      "modifiers": 8,
+      "nativeVirtualKeyCode": 37,
+      "type": "keyUp",
+      "windowsVirtualKeyCode": 37,
+    },
+  },
+  {
+    "method": "Input.dispatchKeyEvent",
+    "params": {
+      "code": "ArrowLeft",
+      "key": "ArrowLeft",
+      "modifiers": 8,
+      "nativeVirtualKeyCode": 37,
+      "type": "rawKeyDown",
+      "windowsVirtualKeyCode": 37,
+    },
+  },
+  {
+    "method": "Input.dispatchKeyEvent",
+    "params": {
+      "code": "ArrowLeft",
+      "key": "ArrowLeft",
+      "modifiers": 8,
+      "nativeVirtualKeyCode": 37,
+      "type": "keyUp",
+      "windowsVirtualKeyCode": 37,
+    },
+  },
+  {
+    "method": "Input.dispatchKeyEvent",
+    "params": {
+      "code": "ArrowLeft",
+      "key": "ArrowLeft",
+      "modifiers": 8,
+      "nativeVirtualKeyCode": 37,
+      "type": "rawKeyDown",
+      "windowsVirtualKeyCode": 37,
+    },
+  },
+  {
+    "method": "Input.dispatchKeyEvent",
+    "params": {
+      "code": "ArrowLeft",
+      "key": "ArrowLeft",
+      "modifiers": 8,
+      "nativeVirtualKeyCode": 37,
+      "type": "keyUp",
+      "windowsVirtualKeyCode": 37,
+    },
+  },
+  {
+    "method": "Input.dispatchKeyEvent",
+    "params": {
+      "code": "ArrowLeft",
+      "key": "ArrowLeft",
+      "modifiers": 8,
+      "nativeVirtualKeyCode": 37,
+      "type": "rawKeyDown",
+      "windowsVirtualKeyCode": 37,
+    },
+  },
+  {
+    "method": "Input.dispatchKeyEvent",
+    "params": {
+      "code": "ArrowLeft",
+      "key": "ArrowLeft",
+      "modifiers": 8,
+      "nativeVirtualKeyCode": 37,
+      "type": "keyUp",
+      "windowsVirtualKeyCode": 37,
+    },
+  },
+  {
+    "method": "Runtime.evaluate",
+    "params": {
+      "expression": "(() => { const selectors = ["#insertLinkButton","[aria-label*=\\"リンクを挿入\\"]","[aria-label*=\\"Insert link\\"]"]; const vw = window.innerWidth || 99999; const vh = window.innerHeight || 99999; for (const sel of selectors) { const els = Array.from(document.querySelectorAll(sel)); for (const el of els) { const r = el.getBoundingClientRect(); if (r.width <= 0 || r.height <= 0) continue; if (r.left < 0 || r.top < 0 || r.right > vw || r.bottom > vh) continue; const cs = getComputedStyle(el); if (cs.display === 'none' || cs.visibility === 'hidden' || Number(cs.opacity) < 0.5) { continue; } if (el.getAttribute('aria-hidden') === 'true') continue; return { x: r.left + r.width / 2, y: r.top + r.height / 2 }; } } return null; })()",
+      "returnByValue": true,
+    },
+  },
+  {
+    "method": "Input.dispatchMouseEvent",
+    "params": {
+      "button": "none",
+      "buttons": 0,
+      "type": "mouseMoved",
+      "x": 100,
+      "y": 50,
+    },
+  },
+  {
+    "method": "Input.dispatchMouseEvent",
+    "params": {
+      "button": "left",
+      "buttons": 1,
+      "clickCount": 1,
+      "type": "mousePressed",
+      "x": 100,
+      "y": 50,
+    },
+  },
+  {
+    "method": "Input.dispatchMouseEvent",
+    "params": {
+      "button": "left",
+      "buttons": 0,
+      "clickCount": 1,
+      "type": "mouseReleased",
+      "x": 100,
+      "y": 50,
+    },
+  },
+  {
+    "method": "Runtime.evaluate",
+    "params": {
+      "expression": "(() => { const selectors = [".docs-link-insertlinkbubble-input","input.docs-link-urlinput",".docs-linkbubble-bubble input[type=\\"text\\"]","input[aria-label*=\\"検索またはリンクを貼り付け\\"]","input[aria-label*=\\"Search or paste a link\\"]","input[placeholder*=\\"検索またはリンクを貼り付け\\"]","input[placeholder*=\\"Search or paste a link\\"]","[role=\\"dialog\\"] input[type=\\"text\\"]"]; for (const sel of selectors) { for (const el of Array.from(document.querySelectorAll(sel))) { const r = el.getBoundingClientRect(); if (r.width <= 40 || r.height <= 12) continue; const cs = getComputedStyle(el); if (cs.display === 'none' || cs.visibility === 'hidden' || Number(cs.opacity) < 0.5) continue; return { x: r.left + r.width / 2, y: r.top + r.height / 2 }; } } return null; })()",
+      "returnByValue": true,
+    },
+  },
+  {
+    "method": "Input.dispatchMouseEvent",
+    "params": {
+      "button": "none",
+      "buttons": 0,
+      "type": "mouseMoved",
+      "x": 170,
+      "y": 65,
+    },
+  },
+  {
+    "method": "Input.dispatchMouseEvent",
+    "params": {
+      "button": "left",
+      "buttons": 1,
+      "clickCount": 1,
+      "type": "mousePressed",
+      "x": 170,
+      "y": 65,
+    },
+  },
+  {
+    "method": "Input.dispatchMouseEvent",
+    "params": {
+      "button": "left",
+      "buttons": 0,
+      "clickCount": 1,
+      "type": "mouseReleased",
+      "x": 170,
+      "y": 65,
+    },
+  },
+  {
+    "method": "Runtime.evaluate",
+    "params": {
+      "expression": "(() => { const selectors = [".docs-link-insertlinkbubble-input","input.docs-link-urlinput",".docs-linkbubble-bubble input[type=\\"text\\"]","input[aria-label*=\\"検索またはリンクを貼り付け\\"]","input[aria-label*=\\"Search or paste a link\\"]","input[placeholder*=\\"検索またはリンクを貼り付け\\"]","input[placeholder*=\\"Search or paste a link\\"]","[role=\\"dialog\\"] input[type=\\"text\\"]"]; for (const sel of selectors) { for (const el of Array.from(document.querySelectorAll(sel))) { if (!(el instanceof HTMLInputElement)) continue; const r = el.getBoundingClientRect(); if (r.width <= 40 || r.height <= 12) continue; const cs = getComputedStyle(el); if (cs.display === 'none' || cs.visibility === 'hidden' || Number(cs.opacity) < 0.5) continue; el.focus(); el.select(); return { ok: document.activeElement === el }; } } return { ok: false }; })()",
+      "returnByValue": true,
+    },
+  },
+  {
+    "method": "Input.dispatchKeyEvent",
+    "params": {
+      "code": "Backspace",
+      "key": "Backspace",
+      "modifiers": 0,
+      "nativeVirtualKeyCode": 8,
+      "type": "rawKeyDown",
+      "windowsVirtualKeyCode": 8,
+    },
+  },
+  {
+    "method": "Input.dispatchKeyEvent",
+    "params": {
+      "code": "Backspace",
+      "key": "Backspace",
+      "modifiers": 0,
+      "nativeVirtualKeyCode": 8,
+      "type": "keyUp",
+      "windowsVirtualKeyCode": 8,
+    },
+  },
+  {
+    "method": "Input.insertText",
+    "params": {
+      "text": "https://example.com",
+    },
+  },
+  {
+    "method": "Runtime.evaluate",
+    "params": {
+      "expression": "(() => { const selectors = [ '.docs-link-insertlinkbubble button', '.docs-linkbubble-bubble button', '[role="dialog"] button', '[role="button"]', ]; for (const sel of selectors) { for (const el of Array.from(document.querySelectorAll(sel))) { const r = el.getBoundingClientRect(); if (r.width <= 0 || r.height <= 0) continue; const cs = getComputedStyle(el); if (cs.display === 'none' || cs.visibility === 'hidden' || Number(cs.opacity) < 0.5) continue; if (el.hasAttribute('disabled') || el.getAttribute('aria-disabled') === 'true') continue; const txt = (el.textContent || el.getAttribute('aria-label') || '').trim(); if (/^(適用|Apply)$/i.test(txt)) { return { x: r.left + r.width / 2, y: r.top + r.height / 2 }; } } } return null; })()",
+      "returnByValue": true,
+    },
+  },
+  {
+    "method": "Input.dispatchMouseEvent",
+    "params": {
+      "button": "none",
+      "buttons": 0,
+      "type": "mouseMoved",
+      "x": 180,
+      "y": 75,
+    },
+  },
+  {
+    "method": "Input.dispatchMouseEvent",
+    "params": {
+      "button": "left",
+      "buttons": 1,
+      "clickCount": 1,
+      "type": "mousePressed",
+      "x": 180,
+      "y": 75,
+    },
+  },
+  {
+    "method": "Input.dispatchMouseEvent",
+    "params": {
+      "button": "left",
+      "buttons": 0,
+      "clickCount": 1,
+      "type": "mouseReleased",
+      "x": 180,
+      "y": 75,
+    },
+  },
+  {
+    "method": "Emulation.setFocusEmulationEnabled",
+    "params": {
+      "enabled": true,
+    },
+  },
+  {
+    "method": "Runtime.evaluate",
+    "params": {
+      "expression": "(() => { const iframe = document.querySelector('.docs-texteventtarget-iframe'); if (iframe && iframe.contentWindow && iframe.contentDocument) { const target = iframe.contentDocument.querySelector('[contenteditable="true"]') || iframe.contentDocument.body; iframe.contentWindow.focus(); if (target && typeof target.focus === 'function') { target.focus(); } return 'iframe_focused'; } return 'no_iframe'; })()",
+      "returnByValue": true,
+    },
+  },
+  {
+    "method": "Runtime.evaluate",
+    "params": {
+      "expression": "Boolean(/Mac|iPhone|iPad/i.test(navigator.platform || navigator.userAgent || ''))",
+      "returnByValue": true,
+    },
+  },
+  {
+    "method": "Input.dispatchKeyEvent",
+    "params": {
+      "code": "End",
+      "key": "End",
+      "modifiers": 0,
+      "nativeVirtualKeyCode": 35,
+      "type": "rawKeyDown",
+      "windowsVirtualKeyCode": 35,
+    },
+  },
+  {
+    "method": "Input.dispatchKeyEvent",
+    "params": {
+      "code": "End",
+      "key": "End",
+      "modifiers": 0,
+      "nativeVirtualKeyCode": 35,
+      "type": "keyUp",
+      "windowsVirtualKeyCode": 35,
+    },
+  },
+]
+`;
+
+exports[`CdpTransport characterization > applyFormat > insertTable > insertTable 1`] = `
+[
+  {
+    "method": "Runtime.evaluate",
+    "params": {
+      "expression": "(() => { const btn = document.querySelector('#docs-insert-menu') || document.querySelector('[role="menubar"] [aria-label*="挿入"]') || document.querySelector('[role="menubar"] [aria-label*="Insert"]'); if (!btn) return null; const r = btn.getBoundingClientRect(); if (r.width <= 0 || r.height <= 0) return null; return { x: r.left + r.width / 2, y: r.top + r.height / 2 }; })()",
+      "returnByValue": true,
+    },
+  },
+  {
+    "method": "Input.dispatchMouseEvent",
+    "params": {
+      "button": "none",
+      "buttons": 0,
+      "type": "mouseMoved",
+      "x": 210,
+      "y": 30,
+    },
+  },
+  {
+    "method": "Input.dispatchMouseEvent",
+    "params": {
+      "button": "left",
+      "buttons": 1,
+      "clickCount": 1,
+      "type": "mousePressed",
+      "x": 210,
+      "y": 30,
+    },
+  },
+  {
+    "method": "Input.dispatchMouseEvent",
+    "params": {
+      "button": "left",
+      "buttons": 0,
+      "clickCount": 1,
+      "type": "mouseReleased",
+      "x": 210,
+      "y": 30,
+    },
+  },
+  {
+    "method": "Runtime.evaluate",
+    "params": {
+      "expression": "(() => { const candidates = Array.from( document.querySelectorAll('.goog-menuitem, .goog-submenu, [role="menuitem"]'), ); const sampleLabels = []; for (const el of candidates) { const r = el.getBoundingClientRect(); if (r.width < 20 || r.height < 12) continue; const cs = getComputedStyle(el); if (cs.display === 'none' || cs.visibility === 'hidden' || Number(cs.opacity) < 0.5) continue; const labelEl = el.querySelector('.goog-menuitem-label') || el.querySelector('.goog-menuitem-content') || el; const rawTxt = (labelEl.textContent || el.getAttribute('aria-label') || '').replace(/\\s+/g, ' ').trim(); if (!rawTxt) continue; if (sampleLabels.length < 12) sampleLabels.push(rawTxt); // Strip trailing arrow symbols and shortcut hints like "(T)" / "（T）" const cleaned = rawTxt .replace(/[▸►▶>]+$/g, '') .replace(/\\s*[\\(（][A-Za-z][\\)）]\\s*$/g, '') .trim(); if (/目次|contents|プロパティ|properties|テンプレート|template|ページ/i.test(cleaned)) continue; if ( cleaned === '表' || /^表(?:\\s|[\\(（▸►▶>]|$)/.test(rawTxt) || /^Table$/i.test(cleaned) || /^Table(?:\\s|[\\(▸►▶>]|$)/i.test(rawTxt) ) { return { pos: { x: r.left + r.width / 2, y: r.top + r.height / 2 }, sampleLabels }; } } return { pos: null, sampleLabels }; })()",
+      "returnByValue": true,
+    },
+  },
+  {
+    "method": "Input.dispatchMouseEvent",
+    "params": {
+      "button": "none",
+      "buttons": 0,
+      "type": "mouseMoved",
+      "x": 220,
+      "y": 40,
+    },
+  },
+  {
+    "method": "Runtime.evaluate",
+    "params": {
+      "expression": "(() => { const pickers = [ ...Array.from(document.querySelectorAll('.goog-dimension-picker')), ...Array.from(document.querySelectorAll('.goog-menu [role="grid"], [role="menu"] [role="grid"]')), ]; const picker = pickers.find((el) => { const r = el.getBoundingClientRect(); const cs = getComputedStyle(el); return r.width > 20 && r.height > 20 && cs.display !== 'none' && cs.visibility !== 'hidden'; }); if (!picker) return null; const catcher = picker.querySelector('.goog-dimension-picker-mousecatcher') || picker.querySelector('.goog-dimension-picker-unhighlighted') || picker; const cr = catcher.getBoundingClientRect(); if (cr.width <= 0 || cr.height <= 0) return null; const hi = picker.querySelector('.goog-dimension-picker-highlighted'); const hr = hi ? hi.getBoundingClientRect() : null; const statusEl = picker.querySelector('.goog-dimension-picker-status'); const statusText = statusEl ? (statusEl.textContent || '').trim() : ''; const m = statusText.match(/(\\d+)\\s*[x×]\\s*(\\d+)/i); const curCols = m ? Number(m[1]) : null; const curRows = m ? Number(m[2]) : null; let pitchX = 18; let pitchY = 18; if (hr && hr.width > 8 && curCols && curCols >= 1) { pitchX = hr.width / curCols; } else if (hr && hr.width >= 10 && hr.width <= 36) { pitchX = hr.width; } if (hr && hr.height > 8 && curRows && curRows >= 1) { pitchY = hr.height / curRows; } else if (hr && hr.height >= 10 && hr.height <= 36) { pitchY = hr.height; } return { left: cr.left, top: cr.top, pitchX, pitchY, curCols, curRows, }; })()",
+      "returnByValue": true,
+    },
+  },
+  {
+    "method": "Input.dispatchMouseEvent",
+    "params": {
+      "button": "none",
+      "buttons": 0,
+      "type": "mouseMoved",
+      "x": 309,
+      "y": 209,
+    },
+  },
+  {
+    "method": "Input.dispatchMouseEvent",
+    "params": {
+      "button": "none",
+      "buttons": 0,
+      "type": "mouseMoved",
+      "x": 327,
+      "y": 227,
+    },
+  },
+  {
+    "method": "Input.dispatchMouseEvent",
+    "params": {
+      "button": "none",
+      "buttons": 0,
+      "type": "mouseMoved",
+      "x": 345,
+      "y": 227,
+    },
+  },
+  {
+    "method": "Runtime.evaluate",
+    "params": {
+      "expression": "(() => { const pickers = [ ...Array.from(document.querySelectorAll('.goog-dimension-picker')), ...Array.from(document.querySelectorAll('.goog-menu [role="grid"], [role="menu"] [role="grid"]')), ]; const picker = pickers.find((el) => { const r = el.getBoundingClientRect(); const cs = getComputedStyle(el); return r.width > 20 && r.height > 20 && cs.display !== 'none' && cs.visibility !== 'hidden'; }); if (!picker) return null; const catcher = picker.querySelector('.goog-dimension-picker-mousecatcher') || picker.querySelector('.goog-dimension-picker-unhighlighted') || picker; const cr = catcher.getBoundingClientRect(); if (cr.width <= 0 || cr.height <= 0) return null; const hi = picker.querySelector('.goog-dimension-picker-highlighted'); const hr = hi ? hi.getBoundingClientRect() : null; const statusEl = picker.querySelector('.goog-dimension-picker-status'); const statusText = statusEl ? (statusEl.textContent || '').trim() : ''; const m = statusText.match(/(\\d+)\\s*[x×]\\s*(\\d+)/i); const curCols = m ? Number(m[1]) : null; const curRows = m ? Number(m[2]) : null; let pitchX = 18; let pitchY = 18; if (hr && hr.width > 8 && curCols && curCols >= 1) { pitchX = hr.width / curCols; } else if (hr && hr.width >= 10 && hr.width <= 36) { pitchX = hr.width; } if (hr && hr.height > 8 && curRows && curRows >= 1) { pitchY = hr.height / curRows; } else if (hr && hr.height >= 10 && hr.height <= 36) { pitchY = hr.height; } return { left: cr.left, top: cr.top, pitchX, pitchY, curCols, curRows, }; })()",
+      "returnByValue": true,
+    },
+  },
+  {
+    "method": "Input.dispatchMouseEvent",
+    "params": {
+      "button": "none",
+      "buttons": 0,
+      "type": "mouseMoved",
+      "x": 345,
+      "y": 227,
+    },
+  },
+  {
+    "method": "Input.dispatchMouseEvent",
+    "params": {
+      "button": "left",
+      "buttons": 1,
+      "clickCount": 1,
+      "type": "mousePressed",
+      "x": 345,
+      "y": 227,
+    },
+  },
+  {
+    "method": "Input.dispatchMouseEvent",
+    "params": {
+      "button": "left",
+      "buttons": 0,
+      "clickCount": 1,
+      "type": "mouseReleased",
+      "x": 345,
+      "y": 227,
+    },
+  },
+  {
+    "method": "Emulation.setFocusEmulationEnabled",
+    "params": {
+      "enabled": true,
+    },
+  },
+  {
+    "method": "Runtime.evaluate",
+    "params": {
+      "expression": "(() => { const iframe = document.querySelector('.docs-texteventtarget-iframe'); if (iframe && iframe.contentWindow && iframe.contentDocument) { const target = iframe.contentDocument.querySelector('[contenteditable="true"]') || iframe.contentDocument.body; iframe.contentWindow.focus(); if (target && typeof target.focus === 'function') { target.focus(); } return 'iframe_focused'; } return 'no_iframe'; })()",
+      "returnByValue": true,
+    },
+  },
+]
+`;
+
+exports[`CdpTransport characterization > applyFormat > listExit > listExit 1`] = `
+[
+  {
+    "method": "Input.dispatchKeyEvent",
+    "params": {
+      "code": "Enter",
+      "key": "Enter",
+      "nativeVirtualKeyCode": 13,
+      "type": "rawKeyDown",
+      "windowsVirtualKeyCode": 13,
+    },
+  },
+  {
+    "method": "Input.dispatchKeyEvent",
+    "params": {
+      "code": "Enter",
+      "key": "Enter",
+      "nativeVirtualKeyCode": 13,
+      "text": "
+",
+      "type": "char",
+      "unmodifiedText": "
+",
+      "windowsVirtualKeyCode": 13,
+    },
+  },
+  {
+    "method": "Input.dispatchKeyEvent",
+    "params": {
+      "code": "Enter",
+      "key": "Enter",
+      "nativeVirtualKeyCode": 13,
+      "type": "keyUp",
+      "windowsVirtualKeyCode": 13,
+    },
+  },
+  {
+    "method": "Runtime.evaluate",
+    "params": {
+      "expression": "(() => { const isBullet = true; const vw = window.innerWidth || 99999; const vh = window.innerHeight || 99999; const preferredIds = isBullet ? ['#addBulletButton'] : ['#addNumberedBulletButton']; const isVisible = (el) => { const r = el.getBoundingClientRect(); if (r.width <= 0 || r.height <= 0) return null; if (r.left < 0 || r.top < 0 || r.right > vw || r.bottom > vh) return null; const cs = getComputedStyle(el); if (cs.display === 'none' || cs.visibility === 'hidden' || Number(cs.opacity) < 0.5) return null; if (el.getAttribute('aria-hidden') === 'true') return null; return { x: r.left + r.width / 2, y: r.top + r.height / 2, pressed: el.getAttribute('aria-pressed') === 'true', }; }; for (const id of preferredIds) { const el = document.querySelector(id); if (el) { const res = isVisible(el); if (res) return res; } } const candidates = Array.from(document.querySelectorAll('[role="button"][aria-label], button[aria-label]')); for (const el of candidates) { const label = (el.getAttribute('aria-label') || '').trim(); if (!label) continue; if (/メニュー|menu|オプション|options|チェックリスト|Checklist/i.test(label)) continue; const matched = isBullet ? /箇条書き|Bulleted list/i.test(label) : /番号付きリスト|Numbered list/i.test(label); if (!matched) continue; const res = isVisible(el); if (res) return res; } return null; })()",
+      "returnByValue": true,
+    },
+  },
+  {
+    "method": "Runtime.evaluate",
+    "params": {
+      "expression": "(() => { const isBullet = false; const vw = window.innerWidth || 99999; const vh = window.innerHeight || 99999; const preferredIds = isBullet ? ['#addBulletButton'] : ['#addNumberedBulletButton']; const isVisible = (el) => { const r = el.getBoundingClientRect(); if (r.width <= 0 || r.height <= 0) return null; if (r.left < 0 || r.top < 0 || r.right > vw || r.bottom > vh) return null; const cs = getComputedStyle(el); if (cs.display === 'none' || cs.visibility === 'hidden' || Number(cs.opacity) < 0.5) return null; if (el.getAttribute('aria-hidden') === 'true') return null; return { x: r.left + r.width / 2, y: r.top + r.height / 2, pressed: el.getAttribute('aria-pressed') === 'true', }; }; for (const id of preferredIds) { const el = document.querySelector(id); if (el) { const res = isVisible(el); if (res) return res; } } const candidates = Array.from(document.querySelectorAll('[role="button"][aria-label], button[aria-label]')); for (const el of candidates) { const label = (el.getAttribute('aria-label') || '').trim(); if (!label) continue; if (/メニュー|menu|オプション|options|チェックリスト|Checklist/i.test(label)) continue; const matched = isBullet ? /箇条書き|Bulleted list/i.test(label) : /番号付きリスト|Numbered list/i.test(label); if (!matched) continue; const res = isVisible(el); if (res) return res; } return null; })()",
+      "returnByValue": true,
+    },
+  },
+  {
+    "method": "Input.dispatchKeyEvent",
+    "params": {
+      "code": "Enter",
+      "key": "Enter",
+      "nativeVirtualKeyCode": 13,
+      "type": "rawKeyDown",
+      "windowsVirtualKeyCode": 13,
+    },
+  },
+  {
+    "method": "Input.dispatchKeyEvent",
+    "params": {
+      "code": "Enter",
+      "key": "Enter",
+      "nativeVirtualKeyCode": 13,
+      "text": "
+",
+      "type": "char",
+      "unmodifiedText": "
+",
+      "windowsVirtualKeyCode": 13,
+    },
+  },
+  {
+    "method": "Input.dispatchKeyEvent",
+    "params": {
+      "code": "Enter",
+      "key": "Enter",
+      "nativeVirtualKeyCode": 13,
+      "type": "keyUp",
+      "windowsVirtualKeyCode": 13,
+    },
+  },
+  {
+    "method": "Input.dispatchKeyEvent",
+    "params": {
+      "code": "Enter",
+      "key": "Enter",
+      "nativeVirtualKeyCode": 13,
+      "type": "rawKeyDown",
+      "windowsVirtualKeyCode": 13,
+    },
+  },
+  {
+    "method": "Input.dispatchKeyEvent",
+    "params": {
+      "code": "Enter",
+      "key": "Enter",
+      "nativeVirtualKeyCode": 13,
+      "text": "
+",
+      "type": "char",
+      "unmodifiedText": "
+",
+      "windowsVirtualKeyCode": 13,
+    },
+  },
+  {
+    "method": "Input.dispatchKeyEvent",
+    "params": {
+      "code": "Enter",
+      "key": "Enter",
+      "nativeVirtualKeyCode": 13,
+      "type": "keyUp",
+      "windowsVirtualKeyCode": 13,
+    },
+  },
+  {
+    "method": "Emulation.setFocusEmulationEnabled",
+    "params": {
+      "enabled": true,
+    },
+  },
+  {
+    "method": "Runtime.evaluate",
+    "params": {
+      "expression": "(() => { const iframe = document.querySelector('.docs-texteventtarget-iframe'); if (iframe && iframe.contentWindow && iframe.contentDocument) { const target = iframe.contentDocument.querySelector('[contenteditable="true"]') || iframe.contentDocument.body; iframe.contentWindow.focus(); if (target && typeof target.focus === 'function') { target.focus(); } return 'iframe_focused'; } return 'no_iframe'; })()",
+      "returnByValue": true,
+    },
+  },
+]
+`;
+
+exports[`CdpTransport characterization > applyFormat > listIndent > negative delta > listIndent -2 1`] = `
+[
+  {
+    "method": "Input.dispatchKeyEvent",
+    "params": {
+      "code": "Tab",
+      "key": "Tab",
+      "modifiers": 8,
+      "nativeVirtualKeyCode": 9,
+      "type": "rawKeyDown",
+      "windowsVirtualKeyCode": 9,
+    },
+  },
+  {
+    "method": "Input.dispatchKeyEvent",
+    "params": {
+      "code": "Tab",
+      "key": "Tab",
+      "modifiers": 8,
+      "nativeVirtualKeyCode": 9,
+      "type": "keyUp",
+      "windowsVirtualKeyCode": 9,
+    },
+  },
+  {
+    "method": "Input.dispatchKeyEvent",
+    "params": {
+      "code": "Tab",
+      "key": "Tab",
+      "modifiers": 8,
+      "nativeVirtualKeyCode": 9,
+      "type": "rawKeyDown",
+      "windowsVirtualKeyCode": 9,
+    },
+  },
+  {
+    "method": "Input.dispatchKeyEvent",
+    "params": {
+      "code": "Tab",
+      "key": "Tab",
+      "modifiers": 8,
+      "nativeVirtualKeyCode": 9,
+      "type": "keyUp",
+      "windowsVirtualKeyCode": 9,
+    },
+  },
+]
+`;
+
+exports[`CdpTransport characterization > applyFormat > listIndent > positive delta > listIndent +2 1`] = `
+[
+  {
+    "method": "Input.dispatchKeyEvent",
+    "params": {
+      "code": "Tab",
+      "key": "Tab",
+      "modifiers": 0,
+      "nativeVirtualKeyCode": 9,
+      "type": "rawKeyDown",
+      "windowsVirtualKeyCode": 9,
+    },
+  },
+  {
+    "method": "Input.dispatchKeyEvent",
+    "params": {
+      "code": "Tab",
+      "key": "Tab",
+      "modifiers": 0,
+      "nativeVirtualKeyCode": 9,
+      "type": "keyUp",
+      "windowsVirtualKeyCode": 9,
+    },
+  },
+  {
+    "method": "Input.dispatchKeyEvent",
+    "params": {
+      "code": "Tab",
+      "key": "Tab",
+      "modifiers": 0,
+      "nativeVirtualKeyCode": 9,
+      "type": "rawKeyDown",
+      "windowsVirtualKeyCode": 9,
+    },
+  },
+  {
+    "method": "Input.dispatchKeyEvent",
+    "params": {
+      "code": "Tab",
+      "key": "Tab",
+      "modifiers": 0,
+      "nativeVirtualKeyCode": 9,
+      "type": "keyUp",
+      "windowsVirtualKeyCode": 9,
+    },
+  },
+]
+`;
+
+exports[`CdpTransport characterization > applyFormat > listStart > bullet > listStart bullet 1`] = `
+[
+  {
+    "method": "Runtime.evaluate",
+    "params": {
+      "expression": "(() => { const isBullet = true; const vw = window.innerWidth || 99999; const vh = window.innerHeight || 99999; const preferredIds = isBullet ? ['#addBulletButton'] : ['#addNumberedBulletButton']; const isVisible = (el) => { const r = el.getBoundingClientRect(); if (r.width <= 0 || r.height <= 0) return null; if (r.left < 0 || r.top < 0 || r.right > vw || r.bottom > vh) return null; const cs = getComputedStyle(el); if (cs.display === 'none' || cs.visibility === 'hidden' || Number(cs.opacity) < 0.5) return null; if (el.getAttribute('aria-hidden') === 'true') return null; return { x: r.left + r.width / 2, y: r.top + r.height / 2, pressed: el.getAttribute('aria-pressed') === 'true', }; }; for (const id of preferredIds) { const el = document.querySelector(id); if (el) { const res = isVisible(el); if (res) return res; } } const candidates = Array.from(document.querySelectorAll('[role="button"][aria-label], button[aria-label]')); for (const el of candidates) { const label = (el.getAttribute('aria-label') || '').trim(); if (!label) continue; if (/メニュー|menu|オプション|options|チェックリスト|Checklist/i.test(label)) continue; const matched = isBullet ? /箇条書き|Bulleted list/i.test(label) : /番号付きリスト|Numbered list/i.test(label); if (!matched) continue; const res = isVisible(el); if (res) return res; } return null; })()",
+      "returnByValue": true,
+    },
+  },
+  {
+    "method": "Input.dispatchMouseEvent",
+    "params": {
+      "button": "none",
+      "buttons": 0,
+      "type": "mouseMoved",
+      "x": 160,
+      "y": 55,
+    },
+  },
+  {
+    "method": "Input.dispatchMouseEvent",
+    "params": {
+      "button": "left",
+      "buttons": 1,
+      "clickCount": 1,
+      "type": "mousePressed",
+      "x": 160,
+      "y": 55,
+    },
+  },
+  {
+    "method": "Input.dispatchMouseEvent",
+    "params": {
+      "button": "left",
+      "buttons": 0,
+      "clickCount": 1,
+      "type": "mouseReleased",
+      "x": 160,
+      "y": 55,
+    },
+  },
+  {
+    "method": "Emulation.setFocusEmulationEnabled",
+    "params": {
+      "enabled": true,
+    },
+  },
+  {
+    "method": "Runtime.evaluate",
+    "params": {
+      "expression": "(() => { const iframe = document.querySelector('.docs-texteventtarget-iframe'); if (iframe && iframe.contentWindow && iframe.contentDocument) { const target = iframe.contentDocument.querySelector('[contenteditable="true"]') || iframe.contentDocument.body; iframe.contentWindow.focus(); if (target && typeof target.focus === 'function') { target.focus(); } return 'iframe_focused'; } return 'no_iframe'; })()",
+      "returnByValue": true,
+    },
+  },
+]
+`;
+
+exports[`CdpTransport characterization > applyFormat > listStart > ordered > listStart ordered 1`] = `
+[
+  {
+    "method": "Runtime.evaluate",
+    "params": {
+      "expression": "(() => { const isBullet = false; const vw = window.innerWidth || 99999; const vh = window.innerHeight || 99999; const preferredIds = isBullet ? ['#addBulletButton'] : ['#addNumberedBulletButton']; const isVisible = (el) => { const r = el.getBoundingClientRect(); if (r.width <= 0 || r.height <= 0) return null; if (r.left < 0 || r.top < 0 || r.right > vw || r.bottom > vh) return null; const cs = getComputedStyle(el); if (cs.display === 'none' || cs.visibility === 'hidden' || Number(cs.opacity) < 0.5) return null; if (el.getAttribute('aria-hidden') === 'true') return null; return { x: r.left + r.width / 2, y: r.top + r.height / 2, pressed: el.getAttribute('aria-pressed') === 'true', }; }; for (const id of preferredIds) { const el = document.querySelector(id); if (el) { const res = isVisible(el); if (res) return res; } } const candidates = Array.from(document.querySelectorAll('[role="button"][aria-label], button[aria-label]')); for (const el of candidates) { const label = (el.getAttribute('aria-label') || '').trim(); if (!label) continue; if (/メニュー|menu|オプション|options|チェックリスト|Checklist/i.test(label)) continue; const matched = isBullet ? /箇条書き|Bulleted list/i.test(label) : /番号付きリスト|Numbered list/i.test(label); if (!matched) continue; const res = isVisible(el); if (res) return res; } return null; })()",
+      "returnByValue": true,
+    },
+  },
+  {
+    "method": "Input.dispatchMouseEvent",
+    "params": {
+      "button": "none",
+      "buttons": 0,
+      "type": "mouseMoved",
+      "x": 160,
+      "y": 55,
+    },
+  },
+  {
+    "method": "Input.dispatchMouseEvent",
+    "params": {
+      "button": "left",
+      "buttons": 1,
+      "clickCount": 1,
+      "type": "mousePressed",
+      "x": 160,
+      "y": 55,
+    },
+  },
+  {
+    "method": "Input.dispatchMouseEvent",
+    "params": {
+      "button": "left",
+      "buttons": 0,
+      "clickCount": 1,
+      "type": "mouseReleased",
+      "x": 160,
+      "y": 55,
+    },
+  },
+  {
+    "method": "Emulation.setFocusEmulationEnabled",
+    "params": {
+      "enabled": true,
+    },
+  },
+  {
+    "method": "Runtime.evaluate",
+    "params": {
+      "expression": "(() => { const iframe = document.querySelector('.docs-texteventtarget-iframe'); if (iframe && iframe.contentWindow && iframe.contentDocument) { const target = iframe.contentDocument.querySelector('[contenteditable="true"]') || iframe.contentDocument.body; iframe.contentWindow.focus(); if (target && typeof target.focus === 'function') { target.focus(); } return 'iframe_focused'; } return 'no_iframe'; })()",
+      "returnByValue": true,
+    },
+  },
+]
+`;
+
+exports[`CdpTransport characterization > applyFormat > paragraphStyle > heading1 > paragraphStyle heading1 1`] = `
+[
+  {
+    "method": "Runtime.evaluate",
+    "params": {
+      "expression": "(() => { const selectors = ["#headingStyleSelect","[aria-label*=\\"スタイル\\"]","[aria-label*=\\"Styles\\"]"]; const vw = window.innerWidth || 99999; const vh = window.innerHeight || 99999; for (const sel of selectors) { const els = Array.from(document.querySelectorAll(sel)); for (const el of els) { const r = el.getBoundingClientRect(); if (r.width <= 0 || r.height <= 0) continue; if (r.left < 0 || r.top < 0 || r.right > vw || r.bottom > vh) continue; const cs = getComputedStyle(el); if (cs.display === 'none' || cs.visibility === 'hidden' || Number(cs.opacity) < 0.5) { continue; } if (el.getAttribute('aria-hidden') === 'true') continue; return { x: r.left + r.width / 2, y: r.top + r.height / 2 }; } } return null; })()",
+      "returnByValue": true,
+    },
+  },
+  {
+    "method": "Input.dispatchMouseEvent",
+    "params": {
+      "button": "none",
+      "buttons": 0,
+      "type": "mouseMoved",
+      "x": 100,
+      "y": 50,
+    },
+  },
+  {
+    "method": "Input.dispatchMouseEvent",
+    "params": {
+      "button": "left",
+      "buttons": 1,
+      "clickCount": 1,
+      "type": "mousePressed",
+      "x": 100,
+      "y": 50,
+    },
+  },
+  {
+    "method": "Input.dispatchMouseEvent",
+    "params": {
+      "button": "left",
+      "buttons": 0,
+      "clickCount": 1,
+      "type": "mouseReleased",
+      "x": 100,
+      "y": 50,
+    },
+  },
+  {
+    "method": "Runtime.evaluate",
+    "params": {
+      "expression": "(() => { const target = "heading1"; const candidates = Array.from( document.querySelectorAll('.goog-menuitem, .goog-submenu, [role="menuitem"], [role="option"]'), ); const matchesStyle = (txt) => { if (target === 'normal') { return /^(?:標準テキスト|Normal\\s*text)(?:\\s|[▸►▶]|$)/i.test(txt); } if (target === 'subtitle') { return /サブタイトル|Subtitle/i.test(txt) && !/を適用|に合わせて更新|Apply|Update/i.test(txt); } if (target === 'title') { return ( (/タイトル/.test(txt) && !/サブタイトル|を適用|に合わせて更新/.test(txt)) || (/^Title\\b/i.test(txt) && !/Subtitle|Apply|Update/i.test(txt)) ); } const m = target.match(/^heading(\\d)$/); if (m) { const n = m[1]; return new RegExp('^(?:見出し\\\\s*' + n + '|Heading\\\\s*' + n + ')(?:\\\\s|[▸►▶]|$)', 'i').test(txt); } return false; }; for (const el of candidates) { const r = el.getBoundingClientRect(); if (r.width < 20 || r.height < 12) continue; const styleObj = getComputedStyle(el); if (styleObj.display === 'none' || styleObj.visibility === 'hidden') continue; const labelEl = el.querySelector('.goog-menuitem-label') || el; const txt = (labelEl.textContent || el.textContent || '').replace(/\\s+/g, ' ').trim(); if (!txt) continue; if (matchesStyle(txt)) { return { x: r.left + Math.min(r.width * 0.4, 80), y: r.top + r.height / 2 }; } } return null; })()",
+      "returnByValue": true,
+    },
+  },
+  {
+    "method": "Input.dispatchMouseEvent",
+    "params": {
+      "button": "none",
+      "buttons": 0,
+      "type": "mouseMoved",
+      "x": 110,
+      "y": 60,
+    },
+  },
+  {
+    "method": "Input.dispatchMouseEvent",
+    "params": {
+      "button": "left",
+      "buttons": 1,
+      "clickCount": 1,
+      "type": "mousePressed",
+      "x": 110,
+      "y": 60,
+    },
+  },
+  {
+    "method": "Input.dispatchMouseEvent",
+    "params": {
+      "button": "left",
+      "buttons": 0,
+      "clickCount": 1,
+      "type": "mouseReleased",
+      "x": 110,
+      "y": 60,
+    },
+  },
+  {
+    "method": "Emulation.setFocusEmulationEnabled",
+    "params": {
+      "enabled": true,
+    },
+  },
+  {
+    "method": "Runtime.evaluate",
+    "params": {
+      "expression": "(() => { const iframe = document.querySelector('.docs-texteventtarget-iframe'); if (iframe && iframe.contentWindow && iframe.contentDocument) { const target = iframe.contentDocument.querySelector('[contenteditable="true"]') || iframe.contentDocument.body; iframe.contentWindow.focus(); if (target && typeof target.focus === 'function') { target.focus(); } return 'iframe_focused'; } return 'no_iframe'; })()",
+      "returnByValue": true,
+    },
+  },
+]
+`;
+
+exports[`CdpTransport characterization > applyFormat > paragraphStyle > heading2 > paragraphStyle heading2 1`] = `
+[
+  {
+    "method": "Runtime.evaluate",
+    "params": {
+      "expression": "(() => { const selectors = ["#headingStyleSelect","[aria-label*=\\"スタイル\\"]","[aria-label*=\\"Styles\\"]"]; const vw = window.innerWidth || 99999; const vh = window.innerHeight || 99999; for (const sel of selectors) { const els = Array.from(document.querySelectorAll(sel)); for (const el of els) { const r = el.getBoundingClientRect(); if (r.width <= 0 || r.height <= 0) continue; if (r.left < 0 || r.top < 0 || r.right > vw || r.bottom > vh) continue; const cs = getComputedStyle(el); if (cs.display === 'none' || cs.visibility === 'hidden' || Number(cs.opacity) < 0.5) { continue; } if (el.getAttribute('aria-hidden') === 'true') continue; return { x: r.left + r.width / 2, y: r.top + r.height / 2 }; } } return null; })()",
+      "returnByValue": true,
+    },
+  },
+  {
+    "method": "Input.dispatchMouseEvent",
+    "params": {
+      "button": "none",
+      "buttons": 0,
+      "type": "mouseMoved",
+      "x": 100,
+      "y": 50,
+    },
+  },
+  {
+    "method": "Input.dispatchMouseEvent",
+    "params": {
+      "button": "left",
+      "buttons": 1,
+      "clickCount": 1,
+      "type": "mousePressed",
+      "x": 100,
+      "y": 50,
+    },
+  },
+  {
+    "method": "Input.dispatchMouseEvent",
+    "params": {
+      "button": "left",
+      "buttons": 0,
+      "clickCount": 1,
+      "type": "mouseReleased",
+      "x": 100,
+      "y": 50,
+    },
+  },
+  {
+    "method": "Runtime.evaluate",
+    "params": {
+      "expression": "(() => { const target = "heading2"; const candidates = Array.from( document.querySelectorAll('.goog-menuitem, .goog-submenu, [role="menuitem"], [role="option"]'), ); const matchesStyle = (txt) => { if (target === 'normal') { return /^(?:標準テキスト|Normal\\s*text)(?:\\s|[▸►▶]|$)/i.test(txt); } if (target === 'subtitle') { return /サブタイトル|Subtitle/i.test(txt) && !/を適用|に合わせて更新|Apply|Update/i.test(txt); } if (target === 'title') { return ( (/タイトル/.test(txt) && !/サブタイトル|を適用|に合わせて更新/.test(txt)) || (/^Title\\b/i.test(txt) && !/Subtitle|Apply|Update/i.test(txt)) ); } const m = target.match(/^heading(\\d)$/); if (m) { const n = m[1]; return new RegExp('^(?:見出し\\\\s*' + n + '|Heading\\\\s*' + n + ')(?:\\\\s|[▸►▶]|$)', 'i').test(txt); } return false; }; for (const el of candidates) { const r = el.getBoundingClientRect(); if (r.width < 20 || r.height < 12) continue; const styleObj = getComputedStyle(el); if (styleObj.display === 'none' || styleObj.visibility === 'hidden') continue; const labelEl = el.querySelector('.goog-menuitem-label') || el; const txt = (labelEl.textContent || el.textContent || '').replace(/\\s+/g, ' ').trim(); if (!txt) continue; if (matchesStyle(txt)) { return { x: r.left + Math.min(r.width * 0.4, 80), y: r.top + r.height / 2 }; } } return null; })()",
+      "returnByValue": true,
+    },
+  },
+  {
+    "method": "Input.dispatchMouseEvent",
+    "params": {
+      "button": "none",
+      "buttons": 0,
+      "type": "mouseMoved",
+      "x": 110,
+      "y": 60,
+    },
+  },
+  {
+    "method": "Input.dispatchMouseEvent",
+    "params": {
+      "button": "left",
+      "buttons": 1,
+      "clickCount": 1,
+      "type": "mousePressed",
+      "x": 110,
+      "y": 60,
+    },
+  },
+  {
+    "method": "Input.dispatchMouseEvent",
+    "params": {
+      "button": "left",
+      "buttons": 0,
+      "clickCount": 1,
+      "type": "mouseReleased",
+      "x": 110,
+      "y": 60,
+    },
+  },
+  {
+    "method": "Emulation.setFocusEmulationEnabled",
+    "params": {
+      "enabled": true,
+    },
+  },
+  {
+    "method": "Runtime.evaluate",
+    "params": {
+      "expression": "(() => { const iframe = document.querySelector('.docs-texteventtarget-iframe'); if (iframe && iframe.contentWindow && iframe.contentDocument) { const target = iframe.contentDocument.querySelector('[contenteditable="true"]') || iframe.contentDocument.body; iframe.contentWindow.focus(); if (target && typeof target.focus === 'function') { target.focus(); } return 'iframe_focused'; } return 'no_iframe'; })()",
+      "returnByValue": true,
+    },
+  },
+]
+`;
+
+exports[`CdpTransport characterization > applyFormat > paragraphStyle > heading3 > paragraphStyle heading3 1`] = `
+[
+  {
+    "method": "Runtime.evaluate",
+    "params": {
+      "expression": "(() => { const selectors = ["#headingStyleSelect","[aria-label*=\\"スタイル\\"]","[aria-label*=\\"Styles\\"]"]; const vw = window.innerWidth || 99999; const vh = window.innerHeight || 99999; for (const sel of selectors) { const els = Array.from(document.querySelectorAll(sel)); for (const el of els) { const r = el.getBoundingClientRect(); if (r.width <= 0 || r.height <= 0) continue; if (r.left < 0 || r.top < 0 || r.right > vw || r.bottom > vh) continue; const cs = getComputedStyle(el); if (cs.display === 'none' || cs.visibility === 'hidden' || Number(cs.opacity) < 0.5) { continue; } if (el.getAttribute('aria-hidden') === 'true') continue; return { x: r.left + r.width / 2, y: r.top + r.height / 2 }; } } return null; })()",
+      "returnByValue": true,
+    },
+  },
+  {
+    "method": "Input.dispatchMouseEvent",
+    "params": {
+      "button": "none",
+      "buttons": 0,
+      "type": "mouseMoved",
+      "x": 100,
+      "y": 50,
+    },
+  },
+  {
+    "method": "Input.dispatchMouseEvent",
+    "params": {
+      "button": "left",
+      "buttons": 1,
+      "clickCount": 1,
+      "type": "mousePressed",
+      "x": 100,
+      "y": 50,
+    },
+  },
+  {
+    "method": "Input.dispatchMouseEvent",
+    "params": {
+      "button": "left",
+      "buttons": 0,
+      "clickCount": 1,
+      "type": "mouseReleased",
+      "x": 100,
+      "y": 50,
+    },
+  },
+  {
+    "method": "Runtime.evaluate",
+    "params": {
+      "expression": "(() => { const target = "heading3"; const candidates = Array.from( document.querySelectorAll('.goog-menuitem, .goog-submenu, [role="menuitem"], [role="option"]'), ); const matchesStyle = (txt) => { if (target === 'normal') { return /^(?:標準テキスト|Normal\\s*text)(?:\\s|[▸►▶]|$)/i.test(txt); } if (target === 'subtitle') { return /サブタイトル|Subtitle/i.test(txt) && !/を適用|に合わせて更新|Apply|Update/i.test(txt); } if (target === 'title') { return ( (/タイトル/.test(txt) && !/サブタイトル|を適用|に合わせて更新/.test(txt)) || (/^Title\\b/i.test(txt) && !/Subtitle|Apply|Update/i.test(txt)) ); } const m = target.match(/^heading(\\d)$/); if (m) { const n = m[1]; return new RegExp('^(?:見出し\\\\s*' + n + '|Heading\\\\s*' + n + ')(?:\\\\s|[▸►▶]|$)', 'i').test(txt); } return false; }; for (const el of candidates) { const r = el.getBoundingClientRect(); if (r.width < 20 || r.height < 12) continue; const styleObj = getComputedStyle(el); if (styleObj.display === 'none' || styleObj.visibility === 'hidden') continue; const labelEl = el.querySelector('.goog-menuitem-label') || el; const txt = (labelEl.textContent || el.textContent || '').replace(/\\s+/g, ' ').trim(); if (!txt) continue; if (matchesStyle(txt)) { return { x: r.left + Math.min(r.width * 0.4, 80), y: r.top + r.height / 2 }; } } return null; })()",
+      "returnByValue": true,
+    },
+  },
+  {
+    "method": "Input.dispatchMouseEvent",
+    "params": {
+      "button": "none",
+      "buttons": 0,
+      "type": "mouseMoved",
+      "x": 110,
+      "y": 60,
+    },
+  },
+  {
+    "method": "Input.dispatchMouseEvent",
+    "params": {
+      "button": "left",
+      "buttons": 1,
+      "clickCount": 1,
+      "type": "mousePressed",
+      "x": 110,
+      "y": 60,
+    },
+  },
+  {
+    "method": "Input.dispatchMouseEvent",
+    "params": {
+      "button": "left",
+      "buttons": 0,
+      "clickCount": 1,
+      "type": "mouseReleased",
+      "x": 110,
+      "y": 60,
+    },
+  },
+  {
+    "method": "Emulation.setFocusEmulationEnabled",
+    "params": {
+      "enabled": true,
+    },
+  },
+  {
+    "method": "Runtime.evaluate",
+    "params": {
+      "expression": "(() => { const iframe = document.querySelector('.docs-texteventtarget-iframe'); if (iframe && iframe.contentWindow && iframe.contentDocument) { const target = iframe.contentDocument.querySelector('[contenteditable="true"]') || iframe.contentDocument.body; iframe.contentWindow.focus(); if (target && typeof target.focus === 'function') { target.focus(); } return 'iframe_focused'; } return 'no_iframe'; })()",
+      "returnByValue": true,
+    },
+  },
+]
+`;
+
+exports[`CdpTransport characterization > applyFormat > paragraphStyle > heading4 > paragraphStyle heading4 1`] = `
+[
+  {
+    "method": "Runtime.evaluate",
+    "params": {
+      "expression": "(() => { const selectors = ["#headingStyleSelect","[aria-label*=\\"スタイル\\"]","[aria-label*=\\"Styles\\"]"]; const vw = window.innerWidth || 99999; const vh = window.innerHeight || 99999; for (const sel of selectors) { const els = Array.from(document.querySelectorAll(sel)); for (const el of els) { const r = el.getBoundingClientRect(); if (r.width <= 0 || r.height <= 0) continue; if (r.left < 0 || r.top < 0 || r.right > vw || r.bottom > vh) continue; const cs = getComputedStyle(el); if (cs.display === 'none' || cs.visibility === 'hidden' || Number(cs.opacity) < 0.5) { continue; } if (el.getAttribute('aria-hidden') === 'true') continue; return { x: r.left + r.width / 2, y: r.top + r.height / 2 }; } } return null; })()",
+      "returnByValue": true,
+    },
+  },
+  {
+    "method": "Input.dispatchMouseEvent",
+    "params": {
+      "button": "none",
+      "buttons": 0,
+      "type": "mouseMoved",
+      "x": 100,
+      "y": 50,
+    },
+  },
+  {
+    "method": "Input.dispatchMouseEvent",
+    "params": {
+      "button": "left",
+      "buttons": 1,
+      "clickCount": 1,
+      "type": "mousePressed",
+      "x": 100,
+      "y": 50,
+    },
+  },
+  {
+    "method": "Input.dispatchMouseEvent",
+    "params": {
+      "button": "left",
+      "buttons": 0,
+      "clickCount": 1,
+      "type": "mouseReleased",
+      "x": 100,
+      "y": 50,
+    },
+  },
+  {
+    "method": "Runtime.evaluate",
+    "params": {
+      "expression": "(() => { const target = "heading4"; const candidates = Array.from( document.querySelectorAll('.goog-menuitem, .goog-submenu, [role="menuitem"], [role="option"]'), ); const matchesStyle = (txt) => { if (target === 'normal') { return /^(?:標準テキスト|Normal\\s*text)(?:\\s|[▸►▶]|$)/i.test(txt); } if (target === 'subtitle') { return /サブタイトル|Subtitle/i.test(txt) && !/を適用|に合わせて更新|Apply|Update/i.test(txt); } if (target === 'title') { return ( (/タイトル/.test(txt) && !/サブタイトル|を適用|に合わせて更新/.test(txt)) || (/^Title\\b/i.test(txt) && !/Subtitle|Apply|Update/i.test(txt)) ); } const m = target.match(/^heading(\\d)$/); if (m) { const n = m[1]; return new RegExp('^(?:見出し\\\\s*' + n + '|Heading\\\\s*' + n + ')(?:\\\\s|[▸►▶]|$)', 'i').test(txt); } return false; }; for (const el of candidates) { const r = el.getBoundingClientRect(); if (r.width < 20 || r.height < 12) continue; const styleObj = getComputedStyle(el); if (styleObj.display === 'none' || styleObj.visibility === 'hidden') continue; const labelEl = el.querySelector('.goog-menuitem-label') || el; const txt = (labelEl.textContent || el.textContent || '').replace(/\\s+/g, ' ').trim(); if (!txt) continue; if (matchesStyle(txt)) { return { x: r.left + Math.min(r.width * 0.4, 80), y: r.top + r.height / 2 }; } } return null; })()",
+      "returnByValue": true,
+    },
+  },
+  {
+    "method": "Input.dispatchMouseEvent",
+    "params": {
+      "button": "none",
+      "buttons": 0,
+      "type": "mouseMoved",
+      "x": 110,
+      "y": 60,
+    },
+  },
+  {
+    "method": "Input.dispatchMouseEvent",
+    "params": {
+      "button": "left",
+      "buttons": 1,
+      "clickCount": 1,
+      "type": "mousePressed",
+      "x": 110,
+      "y": 60,
+    },
+  },
+  {
+    "method": "Input.dispatchMouseEvent",
+    "params": {
+      "button": "left",
+      "buttons": 0,
+      "clickCount": 1,
+      "type": "mouseReleased",
+      "x": 110,
+      "y": 60,
+    },
+  },
+  {
+    "method": "Emulation.setFocusEmulationEnabled",
+    "params": {
+      "enabled": true,
+    },
+  },
+  {
+    "method": "Runtime.evaluate",
+    "params": {
+      "expression": "(() => { const iframe = document.querySelector('.docs-texteventtarget-iframe'); if (iframe && iframe.contentWindow && iframe.contentDocument) { const target = iframe.contentDocument.querySelector('[contenteditable="true"]') || iframe.contentDocument.body; iframe.contentWindow.focus(); if (target && typeof target.focus === 'function') { target.focus(); } return 'iframe_focused'; } return 'no_iframe'; })()",
+      "returnByValue": true,
+    },
+  },
+]
+`;
+
+exports[`CdpTransport characterization > applyFormat > paragraphStyle > normal > paragraphStyle normal 1`] = `
+[
+  {
+    "method": "Runtime.evaluate",
+    "params": {
+      "expression": "(() => { const selectors = ["#headingStyleSelect","[aria-label*=\\"スタイル\\"]","[aria-label*=\\"Styles\\"]"]; const vw = window.innerWidth || 99999; const vh = window.innerHeight || 99999; for (const sel of selectors) { const els = Array.from(document.querySelectorAll(sel)); for (const el of els) { const r = el.getBoundingClientRect(); if (r.width <= 0 || r.height <= 0) continue; if (r.left < 0 || r.top < 0 || r.right > vw || r.bottom > vh) continue; const cs = getComputedStyle(el); if (cs.display === 'none' || cs.visibility === 'hidden' || Number(cs.opacity) < 0.5) { continue; } if (el.getAttribute('aria-hidden') === 'true') continue; return { x: r.left + r.width / 2, y: r.top + r.height / 2 }; } } return null; })()",
+      "returnByValue": true,
+    },
+  },
+  {
+    "method": "Input.dispatchMouseEvent",
+    "params": {
+      "button": "none",
+      "buttons": 0,
+      "type": "mouseMoved",
+      "x": 100,
+      "y": 50,
+    },
+  },
+  {
+    "method": "Input.dispatchMouseEvent",
+    "params": {
+      "button": "left",
+      "buttons": 1,
+      "clickCount": 1,
+      "type": "mousePressed",
+      "x": 100,
+      "y": 50,
+    },
+  },
+  {
+    "method": "Input.dispatchMouseEvent",
+    "params": {
+      "button": "left",
+      "buttons": 0,
+      "clickCount": 1,
+      "type": "mouseReleased",
+      "x": 100,
+      "y": 50,
+    },
+  },
+  {
+    "method": "Runtime.evaluate",
+    "params": {
+      "expression": "(() => { const target = "normal"; const candidates = Array.from( document.querySelectorAll('.goog-menuitem, .goog-submenu, [role="menuitem"], [role="option"]'), ); const matchesStyle = (txt) => { if (target === 'normal') { return /^(?:標準テキスト|Normal\\s*text)(?:\\s|[▸►▶]|$)/i.test(txt); } if (target === 'subtitle') { return /サブタイトル|Subtitle/i.test(txt) && !/を適用|に合わせて更新|Apply|Update/i.test(txt); } if (target === 'title') { return ( (/タイトル/.test(txt) && !/サブタイトル|を適用|に合わせて更新/.test(txt)) || (/^Title\\b/i.test(txt) && !/Subtitle|Apply|Update/i.test(txt)) ); } const m = target.match(/^heading(\\d)$/); if (m) { const n = m[1]; return new RegExp('^(?:見出し\\\\s*' + n + '|Heading\\\\s*' + n + ')(?:\\\\s|[▸►▶]|$)', 'i').test(txt); } return false; }; for (const el of candidates) { const r = el.getBoundingClientRect(); if (r.width < 20 || r.height < 12) continue; const styleObj = getComputedStyle(el); if (styleObj.display === 'none' || styleObj.visibility === 'hidden') continue; const labelEl = el.querySelector('.goog-menuitem-label') || el; const txt = (labelEl.textContent || el.textContent || '').replace(/\\s+/g, ' ').trim(); if (!txt) continue; if (matchesStyle(txt)) { return { x: r.left + Math.min(r.width * 0.4, 80), y: r.top + r.height / 2 }; } } return null; })()",
+      "returnByValue": true,
+    },
+  },
+  {
+    "method": "Input.dispatchMouseEvent",
+    "params": {
+      "button": "none",
+      "buttons": 0,
+      "type": "mouseMoved",
+      "x": 110,
+      "y": 60,
+    },
+  },
+  {
+    "method": "Input.dispatchMouseEvent",
+    "params": {
+      "button": "left",
+      "buttons": 1,
+      "clickCount": 1,
+      "type": "mousePressed",
+      "x": 110,
+      "y": 60,
+    },
+  },
+  {
+    "method": "Input.dispatchMouseEvent",
+    "params": {
+      "button": "left",
+      "buttons": 0,
+      "clickCount": 1,
+      "type": "mouseReleased",
+      "x": 110,
+      "y": 60,
+    },
+  },
+  {
+    "method": "Emulation.setFocusEmulationEnabled",
+    "params": {
+      "enabled": true,
+    },
+  },
+  {
+    "method": "Runtime.evaluate",
+    "params": {
+      "expression": "(() => { const iframe = document.querySelector('.docs-texteventtarget-iframe'); if (iframe && iframe.contentWindow && iframe.contentDocument) { const target = iframe.contentDocument.querySelector('[contenteditable="true"]') || iframe.contentDocument.body; iframe.contentWindow.focus(); if (target && typeof target.focus === 'function') { target.focus(); } return 'iframe_focused'; } return 'no_iframe'; })()",
+      "returnByValue": true,
+    },
+  },
+]
+`;
+
+exports[`CdpTransport characterization > applyFormat > paragraphStyle > subtitle > paragraphStyle subtitle 1`] = `
+[
+  {
+    "method": "Runtime.evaluate",
+    "params": {
+      "expression": "(() => { const selectors = ["#headingStyleSelect","[aria-label*=\\"スタイル\\"]","[aria-label*=\\"Styles\\"]"]; const vw = window.innerWidth || 99999; const vh = window.innerHeight || 99999; for (const sel of selectors) { const els = Array.from(document.querySelectorAll(sel)); for (const el of els) { const r = el.getBoundingClientRect(); if (r.width <= 0 || r.height <= 0) continue; if (r.left < 0 || r.top < 0 || r.right > vw || r.bottom > vh) continue; const cs = getComputedStyle(el); if (cs.display === 'none' || cs.visibility === 'hidden' || Number(cs.opacity) < 0.5) { continue; } if (el.getAttribute('aria-hidden') === 'true') continue; return { x: r.left + r.width / 2, y: r.top + r.height / 2 }; } } return null; })()",
+      "returnByValue": true,
+    },
+  },
+  {
+    "method": "Input.dispatchMouseEvent",
+    "params": {
+      "button": "none",
+      "buttons": 0,
+      "type": "mouseMoved",
+      "x": 100,
+      "y": 50,
+    },
+  },
+  {
+    "method": "Input.dispatchMouseEvent",
+    "params": {
+      "button": "left",
+      "buttons": 1,
+      "clickCount": 1,
+      "type": "mousePressed",
+      "x": 100,
+      "y": 50,
+    },
+  },
+  {
+    "method": "Input.dispatchMouseEvent",
+    "params": {
+      "button": "left",
+      "buttons": 0,
+      "clickCount": 1,
+      "type": "mouseReleased",
+      "x": 100,
+      "y": 50,
+    },
+  },
+  {
+    "method": "Runtime.evaluate",
+    "params": {
+      "expression": "(() => { const target = "subtitle"; const candidates = Array.from( document.querySelectorAll('.goog-menuitem, .goog-submenu, [role="menuitem"], [role="option"]'), ); const matchesStyle = (txt) => { if (target === 'normal') { return /^(?:標準テキスト|Normal\\s*text)(?:\\s|[▸►▶]|$)/i.test(txt); } if (target === 'subtitle') { return /サブタイトル|Subtitle/i.test(txt) && !/を適用|に合わせて更新|Apply|Update/i.test(txt); } if (target === 'title') { return ( (/タイトル/.test(txt) && !/サブタイトル|を適用|に合わせて更新/.test(txt)) || (/^Title\\b/i.test(txt) && !/Subtitle|Apply|Update/i.test(txt)) ); } const m = target.match(/^heading(\\d)$/); if (m) { const n = m[1]; return new RegExp('^(?:見出し\\\\s*' + n + '|Heading\\\\s*' + n + ')(?:\\\\s|[▸►▶]|$)', 'i').test(txt); } return false; }; for (const el of candidates) { const r = el.getBoundingClientRect(); if (r.width < 20 || r.height < 12) continue; const styleObj = getComputedStyle(el); if (styleObj.display === 'none' || styleObj.visibility === 'hidden') continue; const labelEl = el.querySelector('.goog-menuitem-label') || el; const txt = (labelEl.textContent || el.textContent || '').replace(/\\s+/g, ' ').trim(); if (!txt) continue; if (matchesStyle(txt)) { return { x: r.left + Math.min(r.width * 0.4, 80), y: r.top + r.height / 2 }; } } return null; })()",
+      "returnByValue": true,
+    },
+  },
+  {
+    "method": "Input.dispatchMouseEvent",
+    "params": {
+      "button": "none",
+      "buttons": 0,
+      "type": "mouseMoved",
+      "x": 110,
+      "y": 60,
+    },
+  },
+  {
+    "method": "Input.dispatchMouseEvent",
+    "params": {
+      "button": "left",
+      "buttons": 1,
+      "clickCount": 1,
+      "type": "mousePressed",
+      "x": 110,
+      "y": 60,
+    },
+  },
+  {
+    "method": "Input.dispatchMouseEvent",
+    "params": {
+      "button": "left",
+      "buttons": 0,
+      "clickCount": 1,
+      "type": "mouseReleased",
+      "x": 110,
+      "y": 60,
+    },
+  },
+  {
+    "method": "Emulation.setFocusEmulationEnabled",
+    "params": {
+      "enabled": true,
+    },
+  },
+  {
+    "method": "Runtime.evaluate",
+    "params": {
+      "expression": "(() => { const iframe = document.querySelector('.docs-texteventtarget-iframe'); if (iframe && iframe.contentWindow && iframe.contentDocument) { const target = iframe.contentDocument.querySelector('[contenteditable="true"]') || iframe.contentDocument.body; iframe.contentWindow.focus(); if (target && typeof target.focus === 'function') { target.focus(); } return 'iframe_focused'; } return 'no_iframe'; })()",
+      "returnByValue": true,
+    },
+  },
+]
+`;
+
+exports[`CdpTransport characterization > applyFormat > paragraphStyle > title > paragraphStyle title 1`] = `
+[
+  {
+    "method": "Runtime.evaluate",
+    "params": {
+      "expression": "(() => { const selectors = ["#headingStyleSelect","[aria-label*=\\"スタイル\\"]","[aria-label*=\\"Styles\\"]"]; const vw = window.innerWidth || 99999; const vh = window.innerHeight || 99999; for (const sel of selectors) { const els = Array.from(document.querySelectorAll(sel)); for (const el of els) { const r = el.getBoundingClientRect(); if (r.width <= 0 || r.height <= 0) continue; if (r.left < 0 || r.top < 0 || r.right > vw || r.bottom > vh) continue; const cs = getComputedStyle(el); if (cs.display === 'none' || cs.visibility === 'hidden' || Number(cs.opacity) < 0.5) { continue; } if (el.getAttribute('aria-hidden') === 'true') continue; return { x: r.left + r.width / 2, y: r.top + r.height / 2 }; } } return null; })()",
+      "returnByValue": true,
+    },
+  },
+  {
+    "method": "Input.dispatchMouseEvent",
+    "params": {
+      "button": "none",
+      "buttons": 0,
+      "type": "mouseMoved",
+      "x": 100,
+      "y": 50,
+    },
+  },
+  {
+    "method": "Input.dispatchMouseEvent",
+    "params": {
+      "button": "left",
+      "buttons": 1,
+      "clickCount": 1,
+      "type": "mousePressed",
+      "x": 100,
+      "y": 50,
+    },
+  },
+  {
+    "method": "Input.dispatchMouseEvent",
+    "params": {
+      "button": "left",
+      "buttons": 0,
+      "clickCount": 1,
+      "type": "mouseReleased",
+      "x": 100,
+      "y": 50,
+    },
+  },
+  {
+    "method": "Runtime.evaluate",
+    "params": {
+      "expression": "(() => { const target = "title"; const candidates = Array.from( document.querySelectorAll('.goog-menuitem, .goog-submenu, [role="menuitem"], [role="option"]'), ); const matchesStyle = (txt) => { if (target === 'normal') { return /^(?:標準テキスト|Normal\\s*text)(?:\\s|[▸►▶]|$)/i.test(txt); } if (target === 'subtitle') { return /サブタイトル|Subtitle/i.test(txt) && !/を適用|に合わせて更新|Apply|Update/i.test(txt); } if (target === 'title') { return ( (/タイトル/.test(txt) && !/サブタイトル|を適用|に合わせて更新/.test(txt)) || (/^Title\\b/i.test(txt) && !/Subtitle|Apply|Update/i.test(txt)) ); } const m = target.match(/^heading(\\d)$/); if (m) { const n = m[1]; return new RegExp('^(?:見出し\\\\s*' + n + '|Heading\\\\s*' + n + ')(?:\\\\s|[▸►▶]|$)', 'i').test(txt); } return false; }; for (const el of candidates) { const r = el.getBoundingClientRect(); if (r.width < 20 || r.height < 12) continue; const styleObj = getComputedStyle(el); if (styleObj.display === 'none' || styleObj.visibility === 'hidden') continue; const labelEl = el.querySelector('.goog-menuitem-label') || el; const txt = (labelEl.textContent || el.textContent || '').replace(/\\s+/g, ' ').trim(); if (!txt) continue; if (matchesStyle(txt)) { return { x: r.left + Math.min(r.width * 0.4, 80), y: r.top + r.height / 2 }; } } return null; })()",
+      "returnByValue": true,
+    },
+  },
+  {
+    "method": "Input.dispatchMouseEvent",
+    "params": {
+      "button": "none",
+      "buttons": 0,
+      "type": "mouseMoved",
+      "x": 110,
+      "y": 60,
+    },
+  },
+  {
+    "method": "Input.dispatchMouseEvent",
+    "params": {
+      "button": "left",
+      "buttons": 1,
+      "clickCount": 1,
+      "type": "mousePressed",
+      "x": 110,
+      "y": 60,
+    },
+  },
+  {
+    "method": "Input.dispatchMouseEvent",
+    "params": {
+      "button": "left",
+      "buttons": 0,
+      "clickCount": 1,
+      "type": "mouseReleased",
+      "x": 110,
+      "y": 60,
+    },
+  },
+  {
+    "method": "Emulation.setFocusEmulationEnabled",
+    "params": {
+      "enabled": true,
+    },
+  },
+  {
+    "method": "Runtime.evaluate",
+    "params": {
+      "expression": "(() => { const iframe = document.querySelector('.docs-texteventtarget-iframe'); if (iframe && iframe.contentWindow && iframe.contentDocument) { const target = iframe.contentDocument.querySelector('[contenteditable="true"]') || iframe.contentDocument.body; iframe.contentWindow.focus(); if (target && typeof target.focus === 'function') { target.focus(); } return 'iframe_focused'; } return 'no_iframe'; })()",
+      "returnByValue": true,
+    },
+  },
+]
+`;
+
+exports[`CdpTransport characterization > applyFormat > tableNextCell > tableNextCell 1`] = `
+[
+  {
+    "method": "Input.dispatchKeyEvent",
+    "params": {
+      "code": "Tab",
+      "key": "Tab",
+      "modifiers": 0,
+      "nativeVirtualKeyCode": 9,
+      "type": "rawKeyDown",
+      "windowsVirtualKeyCode": 9,
+    },
+  },
+  {
+    "method": "Input.dispatchKeyEvent",
+    "params": {
+      "code": "Tab",
+      "key": "Tab",
+      "modifiers": 0,
+      "nativeVirtualKeyCode": 9,
+      "type": "keyUp",
+      "windowsVirtualKeyCode": 9,
+    },
+  },
+]
+`;
+
+exports[`CdpTransport characterization > applyFormat > textAlign > center > textAlign center 1`] = `
+[
+  {
+    "method": "Runtime.evaluate",
+    "params": {
+      "expression": "Boolean(/Mac|iPhone|iPad/i.test(navigator.platform || navigator.userAgent || ''))",
+      "returnByValue": true,
+    },
+  },
+  {
+    "method": "Input.dispatchKeyEvent",
+    "params": {
+      "code": "KeyE",
+      "key": "e",
+      "modifiers": 10,
+      "nativeVirtualKeyCode": 69,
+      "type": "rawKeyDown",
+      "windowsVirtualKeyCode": 69,
+    },
+  },
+  {
+    "method": "Input.dispatchKeyEvent",
+    "params": {
+      "code": "KeyE",
+      "key": "e",
+      "modifiers": 10,
+      "nativeVirtualKeyCode": 69,
+      "type": "keyUp",
+      "windowsVirtualKeyCode": 69,
+    },
+  },
+]
+`;
+
+exports[`CdpTransport characterization > applyFormat > textAlign > justify > textAlign justify 1`] = `
+[
+  {
+    "method": "Runtime.evaluate",
+    "params": {
+      "expression": "Boolean(/Mac|iPhone|iPad/i.test(navigator.platform || navigator.userAgent || ''))",
+      "returnByValue": true,
+    },
+  },
+  {
+    "method": "Input.dispatchKeyEvent",
+    "params": {
+      "code": "KeyJ",
+      "key": "j",
+      "modifiers": 10,
+      "nativeVirtualKeyCode": 74,
+      "type": "rawKeyDown",
+      "windowsVirtualKeyCode": 74,
+    },
+  },
+  {
+    "method": "Input.dispatchKeyEvent",
+    "params": {
+      "code": "KeyJ",
+      "key": "j",
+      "modifiers": 10,
+      "nativeVirtualKeyCode": 74,
+      "type": "keyUp",
+      "windowsVirtualKeyCode": 74,
+    },
+  },
+]
+`;
+
+exports[`CdpTransport characterization > applyFormat > textAlign > left > textAlign left 1`] = `
+[
+  {
+    "method": "Runtime.evaluate",
+    "params": {
+      "expression": "Boolean(/Mac|iPhone|iPad/i.test(navigator.platform || navigator.userAgent || ''))",
+      "returnByValue": true,
+    },
+  },
+  {
+    "method": "Input.dispatchKeyEvent",
+    "params": {
+      "code": "KeyL",
+      "key": "l",
+      "modifiers": 10,
+      "nativeVirtualKeyCode": 76,
+      "type": "rawKeyDown",
+      "windowsVirtualKeyCode": 76,
+    },
+  },
+  {
+    "method": "Input.dispatchKeyEvent",
+    "params": {
+      "code": "KeyL",
+      "key": "l",
+      "modifiers": 10,
+      "nativeVirtualKeyCode": 76,
+      "type": "keyUp",
+      "windowsVirtualKeyCode": 76,
+    },
+  },
+]
+`;
+
+exports[`CdpTransport characterization > applyFormat > textAlign > right > textAlign right 1`] = `
+[
+  {
+    "method": "Runtime.evaluate",
+    "params": {
+      "expression": "Boolean(/Mac|iPhone|iPad/i.test(navigator.platform || navigator.userAgent || ''))",
+      "returnByValue": true,
+    },
+  },
+  {
+    "method": "Input.dispatchKeyEvent",
+    "params": {
+      "code": "KeyR",
+      "key": "r",
+      "modifiers": 10,
+      "nativeVirtualKeyCode": 82,
+      "type": "rawKeyDown",
+      "windowsVirtualKeyCode": 82,
+    },
+  },
+  {
+    "method": "Input.dispatchKeyEvent",
+    "params": {
+      "code": "KeyR",
+      "key": "r",
+      "modifiers": 10,
+      "nativeVirtualKeyCode": 82,
+      "type": "keyUp",
+      "windowsVirtualKeyCode": 82,
+    },
+  },
+]
+`;
+
+exports[`CdpTransport characterization > applyFormat > textColor > backwardChars > textColor backwardChars 1`] = `
+[
+  {
+    "method": "Input.dispatchKeyEvent",
+    "params": {
+      "code": "ArrowLeft",
+      "key": "ArrowLeft",
+      "modifiers": 8,
+      "nativeVirtualKeyCode": 37,
+      "type": "rawKeyDown",
+      "windowsVirtualKeyCode": 37,
+    },
+  },
+  {
+    "method": "Input.dispatchKeyEvent",
+    "params": {
+      "code": "ArrowLeft",
+      "key": "ArrowLeft",
+      "modifiers": 8,
+      "nativeVirtualKeyCode": 37,
+      "type": "keyUp",
+      "windowsVirtualKeyCode": 37,
+    },
+  },
+  {
+    "method": "Input.dispatchKeyEvent",
+    "params": {
+      "code": "ArrowLeft",
+      "key": "ArrowLeft",
+      "modifiers": 8,
+      "nativeVirtualKeyCode": 37,
+      "type": "rawKeyDown",
+      "windowsVirtualKeyCode": 37,
+    },
+  },
+  {
+    "method": "Input.dispatchKeyEvent",
+    "params": {
+      "code": "ArrowLeft",
+      "key": "ArrowLeft",
+      "modifiers": 8,
+      "nativeVirtualKeyCode": 37,
+      "type": "keyUp",
+      "windowsVirtualKeyCode": 37,
+    },
+  },
+  {
+    "method": "Input.dispatchKeyEvent",
+    "params": {
+      "code": "ArrowLeft",
+      "key": "ArrowLeft",
+      "modifiers": 8,
+      "nativeVirtualKeyCode": 37,
+      "type": "rawKeyDown",
+      "windowsVirtualKeyCode": 37,
+    },
+  },
+  {
+    "method": "Input.dispatchKeyEvent",
+    "params": {
+      "code": "ArrowLeft",
+      "key": "ArrowLeft",
+      "modifiers": 8,
+      "nativeVirtualKeyCode": 37,
+      "type": "keyUp",
+      "windowsVirtualKeyCode": 37,
+    },
+  },
+  {
+    "method": "Runtime.evaluate",
+    "params": {
+      "expression": "(() => { const selectors = ["#textColorButton","[aria-label*=\\"テキストの色\\"]","[aria-label*=\\"Text color\\"]"]; const vw = window.innerWidth || 99999; const vh = window.innerHeight || 99999; for (const sel of selectors) { const els = Array.from(document.querySelectorAll(sel)); for (const el of els) { const r = el.getBoundingClientRect(); if (r.width <= 0 || r.height <= 0) continue; if (r.left < 0 || r.top < 0 || r.right > vw || r.bottom > vh) continue; const cs = getComputedStyle(el); if (cs.display === 'none' || cs.visibility === 'hidden' || Number(cs.opacity) < 0.5) { continue; } if (el.getAttribute('aria-hidden') === 'true') continue; return { x: r.left + r.width / 2, y: r.top + r.height / 2 }; } } return null; })()",
+      "returnByValue": true,
+    },
+  },
+  {
+    "method": "Input.dispatchMouseEvent",
+    "params": {
+      "button": "none",
+      "buttons": 0,
+      "type": "mouseMoved",
+      "x": 100,
+      "y": 50,
+    },
+  },
+  {
+    "method": "Input.dispatchMouseEvent",
+    "params": {
+      "button": "left",
+      "buttons": 1,
+      "clickCount": 1,
+      "type": "mousePressed",
+      "x": 100,
+      "y": 50,
+    },
+  },
+  {
+    "method": "Input.dispatchMouseEvent",
+    "params": {
+      "button": "left",
+      "buttons": 0,
+      "clickCount": 1,
+      "type": "mouseReleased",
+      "x": 100,
+      "y": 50,
+    },
+  },
+  {
+    "method": "Runtime.evaluate",
+    "params": {
+      "expression": "(() => { const tr = 255; const tg = 0; const tb = 0; const parseRgb = (str) => { if (!str || str === 'transparent') return null; const m = str.match(/rgba?\\(\\s*(\\d+)\\s*,\\s*(\\d+)\\s*,\\s*(\\d+)(?:\\s*,\\s*([\\d.]+))?\\s*\\)/i); if (!m) return null; if (m[4] !== undefined && Number(m[4]) < 0.5) return null; return [Number(m[1]), Number(m[2]), Number(m[3])]; }; const parseHex = (hex) => { if (!hex) return null; const h = hex.trim().replace(/^#/, ''); if (!/^[0-9a-f]{6}$/i.test(h)) return null; return [ parseInt(h.slice(0, 2), 16), parseInt(h.slice(2, 4), 16), parseInt(h.slice(4, 6), 16), ]; }; const cells = Array.from( document.querySelectorAll( '.docs-material-colorpalette-cell, .goog-palette-cell, [role="gridcell"][data-color], [role="gridcell"] .docs-material-colorpalette-colorswatch', ), ); let best = null; for (const el of cells) { const r = el.getBoundingClientRect(); if (r.width < 10 || r.height < 10 || r.width > 40 || r.height > 40) continue; if (Math.abs(r.width - r.height) > 10) continue; if (r.top < 0 || r.left < 0) continue; const cs = getComputedStyle(el); if (cs.display === 'none' || cs.visibility === 'hidden' || Number(cs.opacity) < 0.5) continue; const inner = el.querySelector('.docs-material-colorpalette-colorswatch') || el.querySelector('[style*="background"]') || el; const rgb = parseHex(el.getAttribute('data-color')) || parseHex(inner.getAttribute && inner.getAttribute('data-color')) || parseRgb(getComputedStyle(inner).backgroundColor) || parseRgb(cs.backgroundColor); if (!rgb) continue; const dist = Math.hypot(rgb[0] - tr, rgb[1] - tg, rgb[2] - tb); if (!best || dist < best.dist) { best = { x: r.left + r.width / 2, y: r.top + r.height / 2, dist }; } } return best; })()",
+      "returnByValue": true,
+    },
+  },
+  {
+    "method": "Input.dispatchMouseEvent",
+    "params": {
+      "button": "none",
+      "buttons": 0,
+      "type": "mouseMoved",
+      "x": 120,
+      "y": 70,
+    },
+  },
+  {
+    "method": "Input.dispatchMouseEvent",
+    "params": {
+      "button": "left",
+      "buttons": 1,
+      "clickCount": 1,
+      "type": "mousePressed",
+      "x": 120,
+      "y": 70,
+    },
+  },
+  {
+    "method": "Input.dispatchMouseEvent",
+    "params": {
+      "button": "left",
+      "buttons": 0,
+      "clickCount": 1,
+      "type": "mouseReleased",
+      "x": 120,
+      "y": 70,
+    },
+  },
+  {
+    "method": "Emulation.setFocusEmulationEnabled",
+    "params": {
+      "enabled": true,
+    },
+  },
+  {
+    "method": "Runtime.evaluate",
+    "params": {
+      "expression": "(() => { const iframe = document.querySelector('.docs-texteventtarget-iframe'); if (iframe && iframe.contentWindow && iframe.contentDocument) { const target = iframe.contentDocument.querySelector('[contenteditable="true"]') || iframe.contentDocument.body; iframe.contentWindow.focus(); if (target && typeof target.focus === 'function') { target.focus(); } return 'iframe_focused'; } return 'no_iframe'; })()",
+      "returnByValue": true,
+    },
+  },
+  {
+    "method": "Input.dispatchKeyEvent",
+    "params": {
+      "code": "ArrowRight",
+      "key": "ArrowRight",
+      "modifiers": 0,
+      "nativeVirtualKeyCode": 39,
+      "type": "rawKeyDown",
+      "windowsVirtualKeyCode": 39,
+    },
+  },
+  {
+    "method": "Input.dispatchKeyEvent",
+    "params": {
+      "code": "ArrowRight",
+      "key": "ArrowRight",
+      "modifiers": 0,
+      "nativeVirtualKeyCode": 39,
+      "type": "keyUp",
+      "windowsVirtualKeyCode": 39,
+    },
+  },
+]
+`;
+
+exports[`CdpTransport characterization > applyFormat > textColor > cursor > textColor cursor 1`] = `
+[
+  {
+    "method": "Runtime.evaluate",
+    "params": {
+      "expression": "(() => { const selectors = ["#textColorButton","[aria-label*=\\"テキストの色\\"]","[aria-label*=\\"Text color\\"]"]; const vw = window.innerWidth || 99999; const vh = window.innerHeight || 99999; for (const sel of selectors) { const els = Array.from(document.querySelectorAll(sel)); for (const el of els) { const r = el.getBoundingClientRect(); if (r.width <= 0 || r.height <= 0) continue; if (r.left < 0 || r.top < 0 || r.right > vw || r.bottom > vh) continue; const cs = getComputedStyle(el); if (cs.display === 'none' || cs.visibility === 'hidden' || Number(cs.opacity) < 0.5) { continue; } if (el.getAttribute('aria-hidden') === 'true') continue; return { x: r.left + r.width / 2, y: r.top + r.height / 2 }; } } return null; })()",
+      "returnByValue": true,
+    },
+  },
+  {
+    "method": "Input.dispatchMouseEvent",
+    "params": {
+      "button": "none",
+      "buttons": 0,
+      "type": "mouseMoved",
+      "x": 100,
+      "y": 50,
+    },
+  },
+  {
+    "method": "Input.dispatchMouseEvent",
+    "params": {
+      "button": "left",
+      "buttons": 1,
+      "clickCount": 1,
+      "type": "mousePressed",
+      "x": 100,
+      "y": 50,
+    },
+  },
+  {
+    "method": "Input.dispatchMouseEvent",
+    "params": {
+      "button": "left",
+      "buttons": 0,
+      "clickCount": 1,
+      "type": "mouseReleased",
+      "x": 100,
+      "y": 50,
+    },
+  },
+  {
+    "method": "Runtime.evaluate",
+    "params": {
+      "expression": "(() => { const tr = 255; const tg = 0; const tb = 0; const parseRgb = (str) => { if (!str || str === 'transparent') return null; const m = str.match(/rgba?\\(\\s*(\\d+)\\s*,\\s*(\\d+)\\s*,\\s*(\\d+)(?:\\s*,\\s*([\\d.]+))?\\s*\\)/i); if (!m) return null; if (m[4] !== undefined && Number(m[4]) < 0.5) return null; return [Number(m[1]), Number(m[2]), Number(m[3])]; }; const parseHex = (hex) => { if (!hex) return null; const h = hex.trim().replace(/^#/, ''); if (!/^[0-9a-f]{6}$/i.test(h)) return null; return [ parseInt(h.slice(0, 2), 16), parseInt(h.slice(2, 4), 16), parseInt(h.slice(4, 6), 16), ]; }; const cells = Array.from( document.querySelectorAll( '.docs-material-colorpalette-cell, .goog-palette-cell, [role="gridcell"][data-color], [role="gridcell"] .docs-material-colorpalette-colorswatch', ), ); let best = null; for (const el of cells) { const r = el.getBoundingClientRect(); if (r.width < 10 || r.height < 10 || r.width > 40 || r.height > 40) continue; if (Math.abs(r.width - r.height) > 10) continue; if (r.top < 0 || r.left < 0) continue; const cs = getComputedStyle(el); if (cs.display === 'none' || cs.visibility === 'hidden' || Number(cs.opacity) < 0.5) continue; const inner = el.querySelector('.docs-material-colorpalette-colorswatch') || el.querySelector('[style*="background"]') || el; const rgb = parseHex(el.getAttribute('data-color')) || parseHex(inner.getAttribute && inner.getAttribute('data-color')) || parseRgb(getComputedStyle(inner).backgroundColor) || parseRgb(cs.backgroundColor); if (!rgb) continue; const dist = Math.hypot(rgb[0] - tr, rgb[1] - tg, rgb[2] - tb); if (!best || dist < best.dist) { best = { x: r.left + r.width / 2, y: r.top + r.height / 2, dist }; } } return best; })()",
+      "returnByValue": true,
+    },
+  },
+  {
+    "method": "Input.dispatchMouseEvent",
+    "params": {
+      "button": "none",
+      "buttons": 0,
+      "type": "mouseMoved",
+      "x": 120,
+      "y": 70,
+    },
+  },
+  {
+    "method": "Input.dispatchMouseEvent",
+    "params": {
+      "button": "left",
+      "buttons": 1,
+      "clickCount": 1,
+      "type": "mousePressed",
+      "x": 120,
+      "y": 70,
+    },
+  },
+  {
+    "method": "Input.dispatchMouseEvent",
+    "params": {
+      "button": "left",
+      "buttons": 0,
+      "clickCount": 1,
+      "type": "mouseReleased",
+      "x": 120,
+      "y": 70,
+    },
+  },
+  {
+    "method": "Emulation.setFocusEmulationEnabled",
+    "params": {
+      "enabled": true,
+    },
+  },
+  {
+    "method": "Runtime.evaluate",
+    "params": {
+      "expression": "(() => { const iframe = document.querySelector('.docs-texteventtarget-iframe'); if (iframe && iframe.contentWindow && iframe.contentDocument) { const target = iframe.contentDocument.querySelector('[contenteditable="true"]') || iframe.contentDocument.body; iframe.contentWindow.focus(); if (target && typeof target.focus === 'function') { target.focus(); } return 'iframe_focused'; } return 'no_iframe'; })()",
+      "returnByValue": true,
+    },
+  },
+]
+`;
+
+exports[`CdpTransport characterization > applyFormat > textColor > paragraph > textColor paragraph 1`] = `
+[
+  {
+    "method": "Runtime.evaluate",
+    "params": {
+      "expression": "Boolean(/Mac|iPhone|iPad/i.test(navigator.platform || navigator.userAgent || ''))",
+      "returnByValue": true,
+    },
+  },
+  {
+    "method": "Input.dispatchKeyEvent",
+    "params": {
+      "code": "Home",
+      "key": "Home",
+      "modifiers": 8,
+      "nativeVirtualKeyCode": 36,
+      "type": "rawKeyDown",
+      "windowsVirtualKeyCode": 36,
+    },
+  },
+  {
+    "method": "Input.dispatchKeyEvent",
+    "params": {
+      "code": "Home",
+      "key": "Home",
+      "modifiers": 8,
+      "nativeVirtualKeyCode": 36,
+      "type": "keyUp",
+      "windowsVirtualKeyCode": 36,
+    },
+  },
+  {
+    "method": "Runtime.evaluate",
+    "params": {
+      "expression": "(() => { const selectors = ["#textColorButton","[aria-label*=\\"テキストの色\\"]","[aria-label*=\\"Text color\\"]"]; const vw = window.innerWidth || 99999; const vh = window.innerHeight || 99999; for (const sel of selectors) { const els = Array.from(document.querySelectorAll(sel)); for (const el of els) { const r = el.getBoundingClientRect(); if (r.width <= 0 || r.height <= 0) continue; if (r.left < 0 || r.top < 0 || r.right > vw || r.bottom > vh) continue; const cs = getComputedStyle(el); if (cs.display === 'none' || cs.visibility === 'hidden' || Number(cs.opacity) < 0.5) { continue; } if (el.getAttribute('aria-hidden') === 'true') continue; return { x: r.left + r.width / 2, y: r.top + r.height / 2 }; } } return null; })()",
+      "returnByValue": true,
+    },
+  },
+  {
+    "method": "Input.dispatchMouseEvent",
+    "params": {
+      "button": "none",
+      "buttons": 0,
+      "type": "mouseMoved",
+      "x": 100,
+      "y": 50,
+    },
+  },
+  {
+    "method": "Input.dispatchMouseEvent",
+    "params": {
+      "button": "left",
+      "buttons": 1,
+      "clickCount": 1,
+      "type": "mousePressed",
+      "x": 100,
+      "y": 50,
+    },
+  },
+  {
+    "method": "Input.dispatchMouseEvent",
+    "params": {
+      "button": "left",
+      "buttons": 0,
+      "clickCount": 1,
+      "type": "mouseReleased",
+      "x": 100,
+      "y": 50,
+    },
+  },
+  {
+    "method": "Runtime.evaluate",
+    "params": {
+      "expression": "(() => { const tr = 255; const tg = 0; const tb = 0; const parseRgb = (str) => { if (!str || str === 'transparent') return null; const m = str.match(/rgba?\\(\\s*(\\d+)\\s*,\\s*(\\d+)\\s*,\\s*(\\d+)(?:\\s*,\\s*([\\d.]+))?\\s*\\)/i); if (!m) return null; if (m[4] !== undefined && Number(m[4]) < 0.5) return null; return [Number(m[1]), Number(m[2]), Number(m[3])]; }; const parseHex = (hex) => { if (!hex) return null; const h = hex.trim().replace(/^#/, ''); if (!/^[0-9a-f]{6}$/i.test(h)) return null; return [ parseInt(h.slice(0, 2), 16), parseInt(h.slice(2, 4), 16), parseInt(h.slice(4, 6), 16), ]; }; const cells = Array.from( document.querySelectorAll( '.docs-material-colorpalette-cell, .goog-palette-cell, [role="gridcell"][data-color], [role="gridcell"] .docs-material-colorpalette-colorswatch', ), ); let best = null; for (const el of cells) { const r = el.getBoundingClientRect(); if (r.width < 10 || r.height < 10 || r.width > 40 || r.height > 40) continue; if (Math.abs(r.width - r.height) > 10) continue; if (r.top < 0 || r.left < 0) continue; const cs = getComputedStyle(el); if (cs.display === 'none' || cs.visibility === 'hidden' || Number(cs.opacity) < 0.5) continue; const inner = el.querySelector('.docs-material-colorpalette-colorswatch') || el.querySelector('[style*="background"]') || el; const rgb = parseHex(el.getAttribute('data-color')) || parseHex(inner.getAttribute && inner.getAttribute('data-color')) || parseRgb(getComputedStyle(inner).backgroundColor) || parseRgb(cs.backgroundColor); if (!rgb) continue; const dist = Math.hypot(rgb[0] - tr, rgb[1] - tg, rgb[2] - tb); if (!best || dist < best.dist) { best = { x: r.left + r.width / 2, y: r.top + r.height / 2, dist }; } } return best; })()",
+      "returnByValue": true,
+    },
+  },
+  {
+    "method": "Input.dispatchMouseEvent",
+    "params": {
+      "button": "none",
+      "buttons": 0,
+      "type": "mouseMoved",
+      "x": 120,
+      "y": 70,
+    },
+  },
+  {
+    "method": "Input.dispatchMouseEvent",
+    "params": {
+      "button": "left",
+      "buttons": 1,
+      "clickCount": 1,
+      "type": "mousePressed",
+      "x": 120,
+      "y": 70,
+    },
+  },
+  {
+    "method": "Input.dispatchMouseEvent",
+    "params": {
+      "button": "left",
+      "buttons": 0,
+      "clickCount": 1,
+      "type": "mouseReleased",
+      "x": 120,
+      "y": 70,
+    },
+  },
+  {
+    "method": "Emulation.setFocusEmulationEnabled",
+    "params": {
+      "enabled": true,
+    },
+  },
+  {
+    "method": "Runtime.evaluate",
+    "params": {
+      "expression": "(() => { const iframe = document.querySelector('.docs-texteventtarget-iframe'); if (iframe && iframe.contentWindow && iframe.contentDocument) { const target = iframe.contentDocument.querySelector('[contenteditable="true"]') || iframe.contentDocument.body; iframe.contentWindow.focus(); if (target && typeof target.focus === 'function') { target.focus(); } return 'iframe_focused'; } return 'no_iframe'; })()",
+      "returnByValue": true,
+    },
+  },
+  {
+    "method": "Input.dispatchKeyEvent",
+    "params": {
+      "code": "ArrowRight",
+      "key": "ArrowRight",
+      "modifiers": 0,
+      "nativeVirtualKeyCode": 39,
+      "type": "rawKeyDown",
+      "windowsVirtualKeyCode": 39,
+    },
+  },
+  {
+    "method": "Input.dispatchKeyEvent",
+    "params": {
+      "code": "ArrowRight",
+      "key": "ArrowRight",
+      "modifiers": 0,
+      "nativeVirtualKeyCode": 39,
+      "type": "keyUp",
+      "windowsVirtualKeyCode": 39,
+    },
+  },
+]
+`;
+
+exports[`CdpTransport characterization > cancelComposition > emptyComposition mode > cancelComposition emptyComposition 1`] = `
+[
+  {
+    "method": "Input.imeSetComposition",
+    "params": {
+      "selectionEnd": 0,
+      "selectionStart": 0,
+      "text": "",
+    },
+  },
+]
+`;
+
+exports[`CdpTransport characterization > cancelComposition > escapeKey mode > cancelComposition escapeKey 1`] = `
+[
+  {
+    "method": "Input.dispatchKeyEvent",
+    "params": {
+      "code": "Escape",
+      "key": "Escape",
+      "nativeVirtualKeyCode": 27,
+      "type": "rawKeyDown",
+      "windowsVirtualKeyCode": 27,
+    },
+  },
+  {
+    "method": "Input.dispatchKeyEvent",
+    "params": {
+      "code": "Escape",
+      "key": "Escape",
+      "nativeVirtualKeyCode": 27,
+      "type": "keyUp",
+      "windowsVirtualKeyCode": 27,
+    },
+  },
+]
+`;
+
+exports[`CdpTransport characterization > checkDocsPageStatus > returns evaluated status > checkDocsPageStatus 1`] = `
+[
+  {
+    "method": "Runtime.evaluate",
+    "params": {
+      "expression": "(() => { const m = location.pathname.match(/\\/document\\/(?:u\\/\\d+\\/)?d\\/([a-zA-Z0-9_-]+)/); const docId = m ? m[1] : null; const hasTextEventTarget = Boolean(document.querySelector('.docs-texteventtarget-iframe')); const modeButton = document.querySelector('#docs-toolbar-mode-switcher'); const modeText = (modeButton && modeButton.textContent || '').trim(); const isSuggestingHint = /提案|Suggesting/i.test(modeText); const isReadOnlyHint = /閲覧|Viewing/i.test(modeText) || !hasTextEventTarget; return { docId, hasTextEventTarget, isReadOnlyHint, isSuggestingHint }; })()",
+      "returnByValue": true,
+    },
+  },
+]
+`;
+
+exports[`CdpTransport characterization > commit > clearBeforeCommit with active composition > commit clearBeforeCommit=true active=true 1`] = `
+[
+  {
+    "method": "Input.imeSetComposition",
+    "params": {
+      "selectionEnd": 0,
+      "selectionStart": 0,
+      "text": "",
+    },
+  },
+  {
+    "method": "Input.insertText",
+    "params": {
+      "text": "hello",
+    },
+  },
+]
+`;
+
+exports[`CdpTransport characterization > commit > clearBeforeCommit without active composition > commit clearBeforeCommit=true active=false 1`] = `
+[
+  {
+    "method": "Input.insertText",
+    "params": {
+      "text": "hello",
+    },
+  },
+]
+`;
+
+exports[`CdpTransport characterization > commit > without clearBeforeCommit > commit clearBeforeCommit=false 1`] = `
+[
+  {
+    "method": "Input.insertText",
+    "params": {
+      "text": "hello",
+    },
+  },
+]
+`;
+
+exports[`CdpTransport characterization > compose > with sendKey229 > compose sendKey229=true 1`] = `
+[
+  {
+    "method": "Input.dispatchKeyEvent",
+    "params": {
+      "key": "Process",
+      "nativeVirtualKeyCode": 229,
+      "type": "rawKeyDown",
+      "windowsVirtualKeyCode": 229,
+    },
+  },
+  {
+    "method": "Input.imeSetComposition",
+    "params": {
+      "selectionEnd": 5,
+      "selectionStart": 5,
+      "text": "こんにちは",
+    },
+  },
+  {
+    "method": "Input.dispatchKeyEvent",
+    "params": {
+      "key": "Process",
+      "nativeVirtualKeyCode": 229,
+      "type": "keyUp",
+      "windowsVirtualKeyCode": 229,
+    },
+  },
+]
+`;
+
+exports[`CdpTransport characterization > compose > without sendKey229 > compose sendKey229=false 1`] = `
+[
+  {
+    "method": "Input.imeSetComposition",
+    "params": {
+      "selectionEnd": 5,
+      "selectionStart": 5,
+      "text": "こんにちは",
+    },
+  },
+]
+`;
+
+exports[`CdpTransport characterization > prepareFocus > both > prepareFocus both 1`] = `
+[
+  {
+    "method": "Emulation.setFocusEmulationEnabled",
+    "params": {
+      "enabled": true,
+    },
+  },
+  {
+    "method": "Runtime.evaluate",
+    "params": {
+      "expression": "(() => { const iframe = document.querySelector('.docs-texteventtarget-iframe'); if (iframe && iframe.contentWindow && iframe.contentDocument) { const target = iframe.contentDocument.querySelector('[contenteditable="true"]') || iframe.contentDocument.body; iframe.contentWindow.focus(); if (target && typeof target.focus === 'function') { target.focus(); } return 'iframe_focused'; } return 'no_iframe'; })()",
+      "returnByValue": true,
+    },
+  },
+]
+`;
+
+exports[`CdpTransport characterization > prepareFocus > emulation > prepareFocus emulation 1`] = `
+[
+  {
+    "method": "Emulation.setFocusEmulationEnabled",
+    "params": {
+      "enabled": true,
+    },
+  },
+]
+`;
+
+exports[`CdpTransport characterization > prepareFocus > iframeFocus > prepareFocus iframeFocus 1`] = `
+[
+  {
+    "method": "Runtime.evaluate",
+    "params": {
+      "expression": "(() => { const iframe = document.querySelector('.docs-texteventtarget-iframe'); if (iframe && iframe.contentWindow && iframe.contentDocument) { const target = iframe.contentDocument.querySelector('[contenteditable="true"]') || iframe.contentDocument.body; iframe.contentWindow.focus(); if (target && typeof target.focus === 'function') { target.focus(); } return 'iframe_focused'; } return 'no_iframe'; })()",
+      "returnByValue": true,
+    },
+  },
+]
+`;
+
+exports[`CdpTransport characterization > prepareFocus > none > prepareFocus none 1`] = `[]`;
+
+exports[`CdpTransport characterization > sendChar > dispatchKeyEvent "!" > sendChar dispatchKeyEvent ! 1`] = `
+[
+  {
+    "method": "Input.dispatchKeyEvent",
+    "params": {
+      "code": undefined,
+      "key": "!",
+      "modifiers": 8,
+      "nativeVirtualKeyCode": 0,
+      "type": "rawKeyDown",
+      "windowsVirtualKeyCode": 0,
+    },
+  },
+  {
+    "method": "Input.dispatchKeyEvent",
+    "params": {
+      "code": undefined,
+      "key": "!",
+      "modifiers": 8,
+      "text": "!",
+      "type": "char",
+      "unmodifiedText": "!",
+    },
+  },
+  {
+    "method": "Input.dispatchKeyEvent",
+    "params": {
+      "code": undefined,
+      "key": "!",
+      "modifiers": 8,
+      "nativeVirtualKeyCode": 0,
+      "type": "keyUp",
+      "windowsVirtualKeyCode": 0,
+    },
+  },
+]
+`;
+
+exports[`CdpTransport characterization > sendChar > dispatchKeyEvent "1" > sendChar dispatchKeyEvent 1 1`] = `
+[
+  {
+    "method": "Input.dispatchKeyEvent",
+    "params": {
+      "code": "Digit1",
+      "key": "1",
+      "modifiers": 0,
+      "nativeVirtualKeyCode": 49,
+      "type": "rawKeyDown",
+      "windowsVirtualKeyCode": 49,
+    },
+  },
+  {
+    "method": "Input.dispatchKeyEvent",
+    "params": {
+      "code": "Digit1",
+      "key": "1",
+      "modifiers": 0,
+      "text": "1",
+      "type": "char",
+      "unmodifiedText": "1",
+    },
+  },
+  {
+    "method": "Input.dispatchKeyEvent",
+    "params": {
+      "code": "Digit1",
+      "key": "1",
+      "modifiers": 0,
+      "nativeVirtualKeyCode": 49,
+      "type": "keyUp",
+      "windowsVirtualKeyCode": 49,
+    },
+  },
+]
+`;
+
+exports[`CdpTransport characterization > sendChar > dispatchKeyEvent "A" > sendChar dispatchKeyEvent A 1`] = `
+[
+  {
+    "method": "Input.dispatchKeyEvent",
+    "params": {
+      "code": "KeyA",
+      "key": "A",
+      "modifiers": 8,
+      "nativeVirtualKeyCode": 65,
+      "type": "rawKeyDown",
+      "windowsVirtualKeyCode": 65,
+    },
+  },
+  {
+    "method": "Input.dispatchKeyEvent",
+    "params": {
+      "code": "KeyA",
+      "key": "A",
+      "modifiers": 8,
+      "text": "A",
+      "type": "char",
+      "unmodifiedText": "A",
+    },
+  },
+  {
+    "method": "Input.dispatchKeyEvent",
+    "params": {
+      "code": "KeyA",
+      "key": "A",
+      "modifiers": 8,
+      "nativeVirtualKeyCode": 65,
+      "type": "keyUp",
+      "windowsVirtualKeyCode": 65,
+    },
+  },
+]
+`;
+
+exports[`CdpTransport characterization > sendChar > dispatchKeyEvent "a" > sendChar dispatchKeyEvent a 1`] = `
+[
+  {
+    "method": "Input.dispatchKeyEvent",
+    "params": {
+      "code": "KeyA",
+      "key": "a",
+      "modifiers": 0,
+      "nativeVirtualKeyCode": 65,
+      "type": "rawKeyDown",
+      "windowsVirtualKeyCode": 65,
+    },
+  },
+  {
+    "method": "Input.dispatchKeyEvent",
+    "params": {
+      "code": "KeyA",
+      "key": "a",
+      "modifiers": 0,
+      "text": "a",
+      "type": "char",
+      "unmodifiedText": "a",
+    },
+  },
+  {
+    "method": "Input.dispatchKeyEvent",
+    "params": {
+      "code": "KeyA",
+      "key": "a",
+      "modifiers": 0,
+      "nativeVirtualKeyCode": 65,
+      "type": "keyUp",
+      "windowsVirtualKeyCode": 65,
+    },
+  },
+]
+`;
+
+exports[`CdpTransport characterization > sendChar > insertText mode > sendChar insertText 1`] = `
+[
+  {
+    "method": "Input.insertText",
+    "params": {
+      "text": "a",
+    },
+  },
+]
+`;
+
+exports[`CdpTransport characterization > sendKey > Backspace > sendKey Backspace 1`] = `
+[
+  {
+    "method": "Input.dispatchKeyEvent",
+    "params": {
+      "code": "Backspace",
+      "key": "Backspace",
+      "nativeVirtualKeyCode": 8,
+      "type": "rawKeyDown",
+      "windowsVirtualKeyCode": 8,
+    },
+  },
+  {
+    "method": "Input.dispatchKeyEvent",
+    "params": {
+      "code": "Backspace",
+      "key": "Backspace",
+      "nativeVirtualKeyCode": 8,
+      "type": "keyUp",
+      "windowsVirtualKeyCode": 8,
+    },
+  },
+]
+`;
+
+exports[`CdpTransport characterization > sendKey > Enter insertText > sendKey Enter insertText 1`] = `
+[
+  {
+    "method": "Input.insertText",
+    "params": {
+      "text": "
+",
+    },
+  },
+]
+`;
+
+exports[`CdpTransport characterization > sendKey > Enter keyDown_text_keyUp > sendKey Enter keyDown_text_keyUp 1`] = `
+[
+  {
+    "method": "Input.dispatchKeyEvent",
+    "params": {
+      "code": "Enter",
+      "key": "Enter",
+      "nativeVirtualKeyCode": 13,
+      "text": "
+",
+      "type": "keyDown",
+      "unmodifiedText": "
+",
+      "windowsVirtualKeyCode": 13,
+    },
+  },
+  {
+    "method": "Input.dispatchKeyEvent",
+    "params": {
+      "code": "Enter",
+      "key": "Enter",
+      "nativeVirtualKeyCode": 13,
+      "type": "keyUp",
+      "windowsVirtualKeyCode": 13,
+    },
+  },
+]
+`;
+
+exports[`CdpTransport characterization > sendKey > Enter rawKeyDown_char_keyUp > sendKey Enter rawKeyDown_char_keyUp 1`] = `
+[
+  {
+    "method": "Input.dispatchKeyEvent",
+    "params": {
+      "code": "Enter",
+      "key": "Enter",
+      "nativeVirtualKeyCode": 13,
+      "type": "rawKeyDown",
+      "windowsVirtualKeyCode": 13,
+    },
+  },
+  {
+    "method": "Input.dispatchKeyEvent",
+    "params": {
+      "code": "Enter",
+      "key": "Enter",
+      "nativeVirtualKeyCode": 13,
+      "text": "
+",
+      "type": "char",
+      "unmodifiedText": "
+",
+      "windowsVirtualKeyCode": 13,
+    },
+  },
+  {
+    "method": "Input.dispatchKeyEvent",
+    "params": {
+      "code": "Enter",
+      "key": "Enter",
+      "nativeVirtualKeyCode": 13,
+      "type": "keyUp",
+      "windowsVirtualKeyCode": 13,
+    },
+  },
+]
+`;
+
+exports[`CdpTransport characterization > sendKey > Tab > sendKey Tab 1`] = `
+[
+  {
+    "method": "Input.dispatchKeyEvent",
+    "params": {
+      "code": "Tab",
+      "key": "Tab",
+      "nativeVirtualKeyCode": 9,
+      "type": "rawKeyDown",
+      "windowsVirtualKeyCode": 9,
+    },
+  },
+  {
+    "method": "Input.dispatchKeyEvent",
+    "params": {
+      "code": "Tab",
+      "key": "Tab",
+      "nativeVirtualKeyCode": 9,
+      "type": "keyUp",
+      "windowsVirtualKeyCode": 9,
+    },
+  },
+]
+`;
+
+exports[`CdpTransport characterization > sendKey > arbitrary key falls back to insertText > sendKey other 1`] = `
+[
+  {
+    "method": "Input.insertText",
+    "params": {
+      "text": "x",
+    },
+  },
+]
+`;
+
+exports[`CdpTransport characterization > sendUndo > non-mac Ctrl+Z > sendUndo 1`] = `
+[
+  {
+    "method": "Runtime.evaluate",
+    "params": {
+      "expression": "Boolean(/Mac|iPhone|iPad/i.test(navigator.platform || navigator.userAgent || ''))",
+      "returnByValue": true,
+    },
+  },
+  {
+    "method": "Input.dispatchKeyEvent",
+    "params": {
+      "code": "KeyZ",
+      "key": "z",
+      "modifiers": 2,
+      "nativeVirtualKeyCode": 90,
+      "type": "rawKeyDown",
+      "windowsVirtualKeyCode": 90,
+    },
+  },
+  {
+    "method": "Input.dispatchKeyEvent",
+    "params": {
+      "code": "KeyZ",
+      "key": "z",
+      "modifiers": 2,
+      "nativeVirtualKeyCode": 90,
+      "type": "keyUp",
+      "windowsVirtualKeyCode": 90,
+    },
+  },
+]
+`;

@@ -1,0 +1,24 @@
+node_modules/
+dist/
+public/dict/
+public/licenses/
+.vite/
+coverage/
+*.tsbuildinfo
+*.log
+.DS_Store
+Thumbs.db
+
+# Chrome extension packaging (private key / packed builds)
+*.pem
+*.crx
+*.zip
+
+# Local environment / editor
+.env
+.env.*
+.vscode/
+.idea/
+
+# 録画の元ファイル（README では GIF を使用）
+docs/assets/screenshots/*.mp4

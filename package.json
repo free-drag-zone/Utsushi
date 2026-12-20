@@ -1,0 +1,57 @@
+{
+  "name": "utsushi",
+  "version": "0.1.0",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "description": "Utsushi - Natural Japanese typing extension for Google Docs (Chrome MV3 + CDP)",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/free-drag-zone/Utsushi.git"
+  },
+  "homepage": "https://github.com/free-drag-zone/Utsushi#readme",
+  "bugs": {
+    "url": "https://github.com/free-drag-zone/Utsushi/issues"
+  },
+  "keywords": [
+    "chrome-extension",
+    "google-docs",
+    "japanese",
+    "ime",
+    "cdp",
+    "kuromoji",
+    "typing",
+    "manifest-v3"
+  ],
+  "engines": {
+    "node": ">=22.12"
+  },
+  "scripts": {
+    "prepare:dict": "node scripts/copy-dict.mjs",
+    "build:app": "vite build",
+    "build:content": "vite build --config vite.content.config.ts",
+    "build": "npm run prepare:dict && npm run build:app && npm run build:content",
+    "typecheck": "tsc --noEmit",
+    "pretest": "npm run prepare:dict",
+    "test": "vitest run",
+    "pretest:watch": "npm run prepare:dict",
+    "test:watch": "vitest"
+  },
+  "dependencies": {
+    "kuromoji": "^0.1.2",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/chrome": "^0.0.312",
+    "@types/node": "^22.14.0",
+    "@types/react": "^19.1.0",
+    "@types/react-dom": "^19.1.0",
+    "@vitejs/plugin-react": "^4.3.4",
+    "fast-check": "^3.23.2",
+    "typescript": "^5.8.2",
+    "vite": "^6.4.0",
+    "vitest": "^5.1.2"
+  }
+}

@@ -1,0 +1,30 @@
+Utsushi — Third-Party Notices
+
+This project bundles and depends on the following third-party software and dictionary data.
+The kuromoji.js code and the MeCab IPADIC dictionary are NOT stored in this repository;
+they are taken from the kuromoji npm package at build time and bundled into the built
+extension (dist/). Full license texts are copied verbatim to dist/licenses/ at build time.
+
+1. kuromoji.js
+   - License: Apache License, Version 2.0
+   - Repository: https://github.com/takuyaa/kuromoji.js
+   - Copyright 2014 Takuya Asano
+   - Copyright 2010-2014 Atilika Inc. and contributors
+
+2. MeCab IPADIC (mecab-ipadic-2.7.0-20070801, bundled as dictionary files under dist/dict/)
+   - Copyright 2000, 2001, 2002, 2003 Nara Institute of Science and Technology.  All Rights Reserved.
+   - Redistributed via kuromoji.js in accordance with the IPADIC license terms
+     included in the kuromoji.js NOTICE file (dist/licenses/kuromoji-NOTICE.md).
+
+3. doublearray
+   - License: MIT License
+   - Repository: https://github.com/takuyaa/doublearray
+   - Copyright (c) 2014 Takuya Asano
+
+4. React, ReactDOM & scheduler
+   - License: MIT License
+   - Copyright (c) Meta Platforms, Inc. and affiliates.
+
+5. Zod
+   - License: MIT License
+   - Copyright (c) 2025 Colin McDonnell

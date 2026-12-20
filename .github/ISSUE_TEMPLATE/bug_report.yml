@@ -1,0 +1,45 @@
+name: 不具合報告
+description: Utsushi の動作に関する不具合を報告します
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        ⚠️ **個人情報・機密情報に注意してください。**
+        原稿本文、Google ドキュメントの URL / ドキュメント ID、検証ラボのレポート JSON（入力した文字列やドキュメント ID が含まれます）をそのまま貼らないでください。
+        再現には、問題が起きる最小限のダミー原稿を使ってください。
+  - type: textarea
+    id: what
+    attributes:
+      label: 起きたこと
+      description: 何をしたら、何が起きたか。期待した結果も書いてください。
+    validations:
+      required: true
+  - type: textarea
+    id: manuscript
+    attributes:
+      label: 再現用の原稿（ダミー文章）
+      render: text
+  - type: input
+    id: chrome
+    attributes:
+      label: Chrome のバージョン
+      placeholder: 例) 159.0.xxxx.xx
+    validations:
+      required: true
+  - type: input
+    id: os
+    attributes:
+      label: OS
+      placeholder: 例) Windows 11
+    validations:
+      required: true
+  - type: input
+    id: docs-lang
+    attributes:
+      label: Google ドキュメントの表示言語
+      placeholder: 例) 日本語
+  - type: input
+    id: version
+    attributes:
+      label: Utsushi のバージョン / コミット
